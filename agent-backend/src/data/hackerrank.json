@@ -1,0 +1,222 @@
+{
+  "templates": [
+    {
+      "id": "tpl-001",
+      "name": "Frontend Engineering Assessment",
+      "category": "frontend",
+      "duration": 90,
+      "questionCount": 4,
+      "skills": ["React", "TypeScript", "CSS", "DOM APIs", "Performance"]
+    },
+    {
+      "id": "tpl-002",
+      "name": "Backend System Design Assessment",
+      "category": "backend",
+      "duration": 120,
+      "questionCount": 3,
+      "skills": ["System Design", "API Design", "Database", "Scalability", "Distributed Systems"]
+    },
+    {
+      "id": "tpl-003",
+      "name": "General Coding Assessment",
+      "category": "general",
+      "duration": 60,
+      "questionCount": 3,
+      "skills": ["Algorithms", "Data Structures", "Problem Solving", "Code Quality"]
+    }
+  ],
+  "assessments": [
+    {
+      "id": "ha-001",
+      "templateId": "tpl-001",
+      "candidateId": "cand-008",
+      "candidateName": "Taylor Martinez",
+      "jobId": "job-001",
+      "status": "completed",
+      "sentAt": "2026-01-24T10:00:00Z",
+      "expiresAt": "2026-01-31T10:00:00Z",
+      "completedAt": "2026-01-25T14:30:00Z"
+    },
+    {
+      "id": "ha-002",
+      "templateId": "tpl-002",
+      "candidateId": "cand-009",
+      "candidateName": "Chris Anderson",
+      "jobId": "job-002",
+      "status": "completed",
+      "sentAt": "2026-01-25T10:00:00Z",
+      "expiresAt": "2026-02-01T10:00:00Z",
+      "completedAt": "2026-01-26T16:00:00Z"
+    },
+    {
+      "id": "ha-003",
+      "templateId": "tpl-003",
+      "candidateId": "cand-010",
+      "candidateName": "Nina Rodriguez",
+      "jobId": "job-003",
+      "status": "completed",
+      "sentAt": "2026-01-26T10:00:00Z",
+      "expiresAt": "2026-02-02T10:00:00Z",
+      "completedAt": "2026-01-27T11:00:00Z"
+    },
+    {
+      "id": "ha-004",
+      "templateId": "tpl-001",
+      "candidateId": "cand-011",
+      "candidateName": "Sam Wilson",
+      "jobId": "job-001",
+      "status": "completed",
+      "sentAt": "2026-01-28T10:00:00Z",
+      "expiresAt": "2026-02-04T10:00:00Z",
+      "completedAt": "2026-01-29T20:15:00Z"
+    },
+    {
+      "id": "ha-005",
+      "templateId": "tpl-002",
+      "candidateId": "cand-012",
+      "candidateName": "Emma Davis",
+      "jobId": "job-002",
+      "status": "completed",
+      "sentAt": "2026-01-28T10:00:00Z",
+      "expiresAt": "2026-02-04T10:00:00Z",
+      "completedAt": "2026-01-30T09:45:00Z"
+    },
+    {
+      "id": "ha-006",
+      "templateId": "tpl-003",
+      "candidateId": "cand-013",
+      "candidateName": "Liam Brown",
+      "jobId": "job-005",
+      "status": "completed",
+      "sentAt": "2026-01-29T10:00:00Z",
+      "expiresAt": "2026-02-05T10:00:00Z",
+      "completedAt": "2026-01-30T15:30:00Z"
+    },
+    {
+      "id": "ha-007",
+      "templateId": "tpl-001",
+      "candidateId": "cand-019",
+      "candidateName": "Kevin Park",
+      "jobId": "job-001",
+      "status": "completed",
+      "sentAt": "2026-01-25T10:00:00Z",
+      "expiresAt": "2026-02-01T10:00:00Z",
+      "completedAt": "2026-01-27T18:00:00Z"
+    },
+    {
+      "id": "ha-008",
+      "templateId": "tpl-001",
+      "candidateId": "cand-003",
+      "candidateName": "Morgan Taylor",
+      "jobId": "job-001",
+      "status": "invited",
+      "sentAt": "2026-02-02T10:00:00Z",
+      "expiresAt": "2026-02-09T10:00:00Z",
+      "completedAt": null
+    },
+    {
+      "id": "ha-009",
+      "templateId": "tpl-003",
+      "candidateId": "cand-007",
+      "candidateName": "Priya Sharma",
+      "jobId": "job-005",
+      "status": "in_progress",
+      "sentAt": "2026-02-01T10:00:00Z",
+      "expiresAt": "2026-02-08T10:00:00Z",
+      "completedAt": null
+    },
+    {
+      "id": "ha-010",
+      "templateId": "tpl-002",
+      "candidateId": "cand-006",
+      "candidateName": "Casey Nguyen",
+      "jobId": "job-002",
+      "status": "expired",
+      "sentAt": "2026-01-20T10:00:00Z",
+      "expiresAt": "2026-01-27T10:00:00Z",
+      "completedAt": null
+    }
+  ],
+  "results": [
+    {
+      "assessmentId": "ha-001",
+      "overallScore": 85,
+      "sectionScores": [
+        { "section": "React Components", "score": 22, "maxScore": 25 },
+        { "section": "TypeScript", "score": 23, "maxScore": 25 },
+        { "section": "CSS Layout", "score": 18, "maxScore": 25 },
+        { "section": "Performance", "score": 22, "maxScore": 25 }
+      ],
+      "completedAt": "2026-01-25T14:30:00Z",
+      "timeSpent": 78
+    },
+    {
+      "assessmentId": "ha-002",
+      "overallScore": 78,
+      "sectionScores": [
+        { "section": "System Design", "score": 28, "maxScore": 35 },
+        { "section": "API Design", "score": 22, "maxScore": 30 },
+        { "section": "Database", "score": 28, "maxScore": 35 }
+      ],
+      "completedAt": "2026-01-26T16:00:00Z",
+      "timeSpent": 105
+    },
+    {
+      "assessmentId": "ha-003",
+      "overallScore": 90,
+      "sectionScores": [
+        { "section": "Algorithms", "score": 32, "maxScore": 35 },
+        { "section": "Data Structures", "score": 28, "maxScore": 30 },
+        { "section": "Problem Solving", "score": 30, "maxScore": 35 }
+      ],
+      "completedAt": "2026-01-27T11:00:00Z",
+      "timeSpent": 42
+    },
+    {
+      "assessmentId": "ha-004",
+      "overallScore": 95,
+      "sectionScores": [
+        { "section": "React Components", "score": 25, "maxScore": 25 },
+        { "section": "TypeScript", "score": 24, "maxScore": 25 },
+        { "section": "CSS Layout", "score": 22, "maxScore": 25 },
+        { "section": "Performance", "score": 24, "maxScore": 25 }
+      ],
+      "completedAt": "2026-01-29T20:15:00Z",
+      "timeSpent": 65
+    },
+    {
+      "assessmentId": "ha-005",
+      "overallScore": 92,
+      "sectionScores": [
+        { "section": "System Design", "score": 33, "maxScore": 35 },
+        { "section": "API Design", "score": 27, "maxScore": 30 },
+        { "section": "Database", "score": 32, "maxScore": 35 }
+      ],
+      "completedAt": "2026-01-30T09:45:00Z",
+      "timeSpent": 95
+    },
+    {
+      "assessmentId": "ha-006",
+      "overallScore": 88,
+      "sectionScores": [
+        { "section": "Algorithms", "score": 30, "maxScore": 35 },
+        { "section": "Data Structures", "score": 28, "maxScore": 30 },
+        { "section": "Problem Solving", "score": 30, "maxScore": 35 }
+      ],
+      "completedAt": "2026-01-30T15:30:00Z",
+      "timeSpent": 48
+    },
+    {
+      "assessmentId": "ha-007",
+      "overallScore": 65,
+      "sectionScores": [
+        { "section": "React Components", "score": 18, "maxScore": 25 },
+        { "section": "TypeScript", "score": 16, "maxScore": 25 },
+        { "section": "CSS Layout", "score": 15, "maxScore": 25 },
+        { "section": "Performance", "score": 16, "maxScore": 25 }
+      ],
+      "completedAt": "2026-01-27T18:00:00Z",
+      "timeSpent": 88
+    }
+  ]
+}

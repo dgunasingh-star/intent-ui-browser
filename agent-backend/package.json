@@ -1,0 +1,22 @@
+{
+  "name": "intent-ui-agent-backend",
+  "version": "0.1.0",
+  "description": "Intelligent backend for Intent UI — HR Talent Acquisition Agent",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "seed": "tsx scripts/seed-data.ts",
+    "test": "tsx --test tests/**/*.test.ts"
+  },
+  "dependencies": {
+    "nanoid": "^5.0.9",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "tsx": "^4.19.2",
+    "@types/node": "^22.10.5"
+  }
+}

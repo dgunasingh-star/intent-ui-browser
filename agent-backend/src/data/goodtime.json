@@ -1,0 +1,170 @@
+{
+  "schedules": [
+    {
+      "id": "gt-001",
+      "candidateName": "Taylor Martinez",
+      "candidateId": "cand-008",
+      "jobId": "job-001",
+      "type": "phone_screen",
+      "status": "completed",
+      "scheduledAt": "2026-01-28T14:00:00Z",
+      "duration": 45,
+      "interviewerIds": ["tm-001"],
+      "meetingLink": "https://meet.google.com/abc-defg-hij"
+    },
+    {
+      "id": "gt-002",
+      "candidateName": "Chris Anderson",
+      "candidateId": "cand-009",
+      "jobId": "job-002",
+      "type": "phone_screen",
+      "status": "scheduled",
+      "scheduledAt": "2026-02-05T16:00:00Z",
+      "duration": 45,
+      "interviewerIds": ["tm-001"],
+      "meetingLink": "https://meet.google.com/klm-nopq-rst"
+    },
+    {
+      "id": "gt-003",
+      "candidateName": "Nina Rodriguez",
+      "candidateId": "cand-010",
+      "jobId": "job-003",
+      "type": "phone_screen",
+      "status": "completed",
+      "scheduledAt": "2026-01-31T11:00:00Z",
+      "duration": 45,
+      "interviewerIds": ["tm-003"],
+      "meetingLink": "https://meet.google.com/uvw-xyza-bcd"
+    },
+    {
+      "id": "gt-004",
+      "candidateName": "Sam Wilson",
+      "candidateId": "cand-011",
+      "jobId": "job-001",
+      "type": "technical",
+      "status": "scheduled",
+      "scheduledAt": "2026-02-07T10:00:00Z",
+      "duration": 90,
+      "interviewerIds": ["tm-004", "tm-002"],
+      "meetingLink": "https://meet.google.com/efg-hijk-lmn"
+    },
+    {
+      "id": "gt-005",
+      "candidateName": "Sam Wilson",
+      "candidateId": "cand-011",
+      "jobId": "job-001",
+      "type": "behavioral",
+      "status": "scheduled",
+      "scheduledAt": "2026-02-10T14:00:00Z",
+      "duration": 60,
+      "interviewerIds": ["tm-002"],
+      "meetingLink": "https://meet.google.com/opq-rstu-vwx"
+    },
+    {
+      "id": "gt-006",
+      "candidateName": "Emma Davis",
+      "candidateId": "cand-012",
+      "jobId": "job-002",
+      "type": "technical",
+      "status": "cancelled",
+      "scheduledAt": "2026-02-06T10:00:00Z",
+      "duration": 90,
+      "interviewerIds": ["tm-004", "tm-002"],
+      "cancelReason": "Candidate requested reschedule due to conflict with existing commitment"
+    },
+    {
+      "id": "gt-007",
+      "candidateName": "Liam Brown",
+      "candidateId": "cand-013",
+      "jobId": "job-005",
+      "type": "technical",
+      "status": "scheduled",
+      "scheduledAt": "2026-02-08T13:00:00Z",
+      "duration": 90,
+      "interviewerIds": ["tm-004"],
+      "meetingLink": "https://meet.google.com/yza-bcde-fgh"
+    },
+    {
+      "id": "gt-008",
+      "candidateName": "Olivia Martinez",
+      "candidateId": "cand-014",
+      "jobId": "job-004",
+      "type": "onsite",
+      "status": "scheduled",
+      "scheduledAt": "2026-02-12T09:00:00Z",
+      "duration": 240,
+      "interviewerIds": ["tm-003", "tm-004", "tm-002"],
+      "location": "SF Office — 4th Floor Conference Room A"
+    },
+    {
+      "id": "gt-009",
+      "candidateName": "Olivia Martinez",
+      "candidateId": "cand-014",
+      "jobId": "job-004",
+      "type": "hiring_manager",
+      "status": "scheduled",
+      "scheduledAt": "2026-02-13T15:00:00Z",
+      "duration": 60,
+      "interviewerIds": ["tm-003"],
+      "meetingLink": "https://meet.google.com/ijk-lmno-pqr"
+    }
+  ],
+  "availability": [
+    {
+      "teamMemberId": "tm-001",
+      "name": "Sarah Chen",
+      "role": "recruiter",
+      "slots": [
+        { "start": "2026-02-03T17:00:00Z", "end": "2026-02-03T19:00:00Z" },
+        { "start": "2026-02-05T17:00:00Z", "end": "2026-02-05T19:00:00Z" },
+        { "start": "2026-02-07T17:00:00Z", "end": "2026-02-07T18:30:00Z" },
+        { "start": "2026-02-10T21:00:00Z", "end": "2026-02-10T23:00:00Z" },
+        { "start": "2026-02-12T17:00:00Z", "end": "2026-02-12T19:00:00Z" }
+      ]
+    },
+    {
+      "teamMemberId": "tm-002",
+      "name": "Marcus Johnson",
+      "role": "hiring_manager",
+      "slots": [
+        { "start": "2026-02-04T22:00:00Z", "end": "2026-02-05T00:00:00Z" },
+        { "start": "2026-02-06T22:00:00Z", "end": "2026-02-07T00:00:00Z" },
+        { "start": "2026-02-11T23:00:00Z", "end": "2026-02-12T01:00:00Z" }
+      ]
+    },
+    {
+      "teamMemberId": "tm-003",
+      "name": "David Kim",
+      "role": "hiring_manager",
+      "slots": [
+        { "start": "2026-02-04T22:00:00Z", "end": "2026-02-05T00:00:00Z" },
+        { "start": "2026-02-06T21:00:00Z", "end": "2026-02-06T23:00:00Z" },
+        { "start": "2026-02-10T22:00:00Z", "end": "2026-02-11T00:00:00Z" },
+        { "start": "2026-02-13T21:00:00Z", "end": "2026-02-13T23:00:00Z" }
+      ]
+    },
+    {
+      "teamMemberId": "tm-004",
+      "name": "Priya Patel",
+      "role": "interviewer",
+      "slots": [
+        { "start": "2026-02-03T18:00:00Z", "end": "2026-02-03T20:00:00Z" },
+        { "start": "2026-02-05T20:00:00Z", "end": "2026-02-05T22:00:00Z" },
+        { "start": "2026-02-07T18:00:00Z", "end": "2026-02-07T19:30:00Z" },
+        { "start": "2026-02-11T17:00:00Z", "end": "2026-02-11T19:00:00Z" },
+        { "start": "2026-02-14T20:00:00Z", "end": "2026-02-14T22:00:00Z" }
+      ]
+    },
+    {
+      "teamMemberId": "tm-005",
+      "name": "Elena Rodriguez",
+      "role": "coordinator",
+      "slots": [
+        { "start": "2026-02-03T17:00:00Z", "end": "2026-02-03T19:00:00Z" },
+        { "start": "2026-02-05T17:00:00Z", "end": "2026-02-05T18:30:00Z" },
+        { "start": "2026-02-10T17:00:00Z", "end": "2026-02-10T19:00:00Z" },
+        { "start": "2026-02-12T17:00:00Z", "end": "2026-02-12T18:30:00Z" }
+      ]
+    }
+  ]
+}

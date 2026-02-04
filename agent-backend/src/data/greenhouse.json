@@ -1,0 +1,2952 @@
+{
+  "pipelineStages": {
+    "sourced": {
+      "id": "sourced",
+      "label": "Sourced",
+      "order": 1,
+      "color": "#6B7280"
+    },
+    "applied": {
+      "id": "applied",
+      "label": "Applied",
+      "order": 2,
+      "color": "#3B82F6"
+    },
+    "screening": {
+      "id": "screening",
+      "label": "Screening",
+      "order": 3,
+      "color": "#8B5CF6"
+    },
+    "phone_screen": {
+      "id": "phone_screen",
+      "label": "Phone Screen",
+      "order": 4,
+      "color": "#EC4899"
+    },
+    "technical": {
+      "id": "technical",
+      "label": "Technical",
+      "order": 5,
+      "color": "#F59E0B"
+    },
+    "onsite": {
+      "id": "onsite",
+      "label": "Onsite",
+      "order": 6,
+      "color": "#10B981"
+    },
+    "offer": {
+      "id": "offer",
+      "label": "Offer",
+      "order": 7,
+      "color": "#06B6D4"
+    },
+    "hired": {
+      "id": "hired",
+      "label": "Hired",
+      "order": 8,
+      "color": "#22C55E"
+    },
+    "rejected": {
+      "id": "rejected",
+      "label": "Rejected",
+      "order": 9,
+      "color": "#EF4444"
+    }
+  },
+  "team": [
+    {
+      "id": "tm-001",
+      "name": "Sarah Chen",
+      "email": "sarah.chen@company.com",
+      "role": "recruiter",
+      "department": "People",
+      "title": "Senior Technical Recruiter",
+      "activeJobIds": [
+        "job-001",
+        "job-002",
+        "job-005"
+      ]
+    },
+    {
+      "id": "tm-002",
+      "name": "Marcus Johnson",
+      "email": "marcus.johnson@company.com",
+      "role": "hiring_manager",
+      "department": "Engineering",
+      "title": "VP of Engineering",
+      "activeJobIds": [
+        "job-001",
+        "job-002",
+        "job-005"
+      ]
+    },
+    {
+      "id": "tm-003",
+      "name": "David Kim",
+      "email": "david.kim@company.com",
+      "role": "hiring_manager",
+      "department": "Product",
+      "title": "Director of Product",
+      "activeJobIds": [
+        "job-003",
+        "job-004"
+      ]
+    },
+    {
+      "id": "tm-004",
+      "name": "Priya Patel",
+      "email": "priya.patel@company.com",
+      "role": "interviewer",
+      "department": "Engineering",
+      "title": "Staff Engineer",
+      "activeJobIds": [
+        "job-001",
+        "job-002",
+        "job-005"
+      ]
+    },
+    {
+      "id": "tm-005",
+      "name": "Elena Rodriguez",
+      "email": "elena.rodriguez@company.com",
+      "role": "coordinator",
+      "department": "People",
+      "title": "Recruiting Coordinator",
+      "activeJobIds": [
+        "job-001",
+        "job-002",
+        "job-003",
+        "job-004",
+        "job-005"
+      ]
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-001",
+      "title": "Senior Frontend Engineer",
+      "department": "Engineering",
+      "team": "Frontend Platform",
+      "location": "San Francisco, CA",
+      "type": "full_time",
+      "remote": "hybrid",
+      "compensation": {
+        "salaryMin": 160000,
+        "salaryMax": 200000,
+        "currency": "USD",
+        "equityMin": 0.03,
+        "equityMax": 0.08,
+        "bonus": "10-15% annual"
+      },
+      "requirements": {
+        "required": [
+          "React",
+          "TypeScript",
+          "CSS/Tailwind",
+          "Performance optimization",
+          "Accessibility"
+        ],
+        "preferred": [
+          "Design systems",
+          "WebGL/Canvas",
+          "Micro-frontends",
+          "GraphQL"
+        ],
+        "yearsExperience": 5,
+        "education": "BS in Computer Science or equivalent"
+      },
+      "description": "We're looking for a Senior Frontend Engineer to lead the development of our next-generation intent-driven UI platform. You'll architect component systems, optimize rendering performance, and collaborate closely with design and product to create interfaces that feel magical.",
+      "hiringManagerId": "tm-002",
+      "recruiterId": "tm-001",
+      "status": "open",
+      "openedAt": "2025-12-15T00:00:00Z",
+      "targetHireDate": "2026-03-15T00:00:00Z",
+      "headcount": 2,
+      "filled": 1
+    },
+    {
+      "id": "job-002",
+      "title": "Staff Backend Engineer",
+      "department": "Engineering",
+      "team": "Platform Infrastructure",
+      "location": "San Francisco, CA",
+      "type": "full_time",
+      "remote": "hybrid",
+      "compensation": {
+        "salaryMin": 180000,
+        "salaryMax": 230000,
+        "currency": "USD",
+        "equityMin": 0.05,
+        "equityMax": 0.12,
+        "bonus": "15-20% annual"
+      },
+      "requirements": {
+        "required": [
+          "Python or Go",
+          "Distributed systems",
+          "API design",
+          "PostgreSQL",
+          "System architecture"
+        ],
+        "preferred": [
+          "Kubernetes",
+          "Event-driven architecture",
+          "ML infrastructure",
+          "gRPC"
+        ],
+        "yearsExperience": 8,
+        "education": "BS/MS in Computer Science"
+      },
+      "description": "Join us as a Staff Backend Engineer to design and scale the infrastructure powering our AI-driven platform. You'll own critical system components, mentor engineers, and make architectural decisions that affect millions of requests per day.",
+      "hiringManagerId": "tm-002",
+      "recruiterId": "tm-001",
+      "status": "open",
+      "openedAt": "2025-12-01T00:00:00Z",
+      "targetHireDate": "2026-03-01T00:00:00Z",
+      "headcount": 1,
+      "filled": 1
+    },
+    {
+      "id": "job-003",
+      "title": "Product Manager — AI Features",
+      "department": "Product",
+      "team": "AI Product",
+      "location": "San Francisco, CA",
+      "type": "full_time",
+      "remote": "hybrid",
+      "compensation": {
+        "salaryMin": 150000,
+        "salaryMax": 180000,
+        "currency": "USD",
+        "equityMin": 0.03,
+        "equityMax": 0.06,
+        "bonus": "10-15% annual"
+      },
+      "requirements": {
+        "required": [
+          "Product management (5+ years)",
+          "AI/ML product experience",
+          "Data-driven decision making",
+          "Stakeholder management",
+          "Technical communication"
+        ],
+        "preferred": [
+          "LLM/NLP experience",
+          "Enterprise SaaS",
+          "Developer tools",
+          "User research"
+        ],
+        "yearsExperience": 5,
+        "education": "BS in CS, MBA preferred"
+      },
+      "description": "We need a Product Manager to define and drive the roadmap for our AI-powered features. You'll work at the intersection of cutting-edge AI capabilities and user-centered design, translating complex technical possibilities into intuitive product experiences.",
+      "hiringManagerId": "tm-003",
+      "recruiterId": "tm-001",
+      "status": "open",
+      "openedAt": "2026-01-05T00:00:00Z",
+      "targetHireDate": "2026-03-30T00:00:00Z",
+      "headcount": 1,
+      "filled": 0
+    },
+    {
+      "id": "job-004",
+      "title": "Senior UX Designer",
+      "department": "Design",
+      "team": "Product Design",
+      "location": "San Francisco, CA",
+      "type": "full_time",
+      "remote": "remote",
+      "compensation": {
+        "salaryMin": 140000,
+        "salaryMax": 170000,
+        "currency": "USD",
+        "equityMin": 0.02,
+        "equityMax": 0.05,
+        "bonus": "10% annual"
+      },
+      "requirements": {
+        "required": [
+          "UX design (5+ years)",
+          "Design systems",
+          "Prototyping (Figma)",
+          "User research",
+          "Interaction design"
+        ],
+        "preferred": [
+          "Motion design",
+          "Voice UI",
+          "Accessibility expertise",
+          "Data visualization"
+        ],
+        "yearsExperience": 5,
+        "education": "Degree in Design, HCI, or equivalent"
+      },
+      "description": "As a Senior UX Designer, you'll shape how users interact with our intent-driven interfaces. This role demands someone who can think beyond traditional UI patterns and design for voice-first, AI-powered experiences that feel natural and delightful.",
+      "hiringManagerId": "tm-003",
+      "recruiterId": "tm-001",
+      "status": "open",
+      "openedAt": "2026-01-10T00:00:00Z",
+      "targetHireDate": "2026-04-01T00:00:00Z",
+      "headcount": 1,
+      "filled": 0
+    },
+    {
+      "id": "job-005",
+      "title": "Data Engineer",
+      "department": "Engineering",
+      "team": "Data Platform",
+      "location": "San Francisco, CA",
+      "type": "full_time",
+      "remote": "hybrid",
+      "compensation": {
+        "salaryMin": 160000,
+        "salaryMax": 200000,
+        "currency": "USD",
+        "equityMin": 0.03,
+        "equityMax": 0.07,
+        "bonus": "10-15% annual"
+      },
+      "requirements": {
+        "required": [
+          "Python",
+          "SQL (advanced)",
+          "Data pipeline design",
+          "Spark or Flink",
+          "Data modeling"
+        ],
+        "preferred": [
+          "dbt",
+          "Airflow",
+          "Real-time streaming",
+          "ML feature stores"
+        ],
+        "yearsExperience": 4,
+        "education": "BS in CS, Data Science, or equivalent"
+      },
+      "description": "We're building the data infrastructure that powers our AI platform. As a Data Engineer, you'll design pipelines, build real-time data systems, and ensure our models have the high-quality data they need to deliver exceptional user experiences.",
+      "hiringManagerId": "tm-002",
+      "recruiterId": "tm-001",
+      "status": "open",
+      "openedAt": "2026-01-08T00:00:00Z",
+      "targetHireDate": "2026-03-15T00:00:00Z",
+      "headcount": 1,
+      "filled": 0
+    }
+  ],
+  "candidates": [
+    {
+      "id": "cand-001",
+      "firstName": "Alex",
+      "lastName": "Rivera",
+      "email": "alex.rivera@gmail.com",
+      "phone": "+1-415-555-0101",
+      "location": "San Francisco, CA",
+      "currentTitle": "Frontend Engineer",
+      "currentCompany": "Stripe",
+      "yearsOfExperience": 6,
+      "skills": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "CSS-in-JS",
+        "GraphQL",
+        "Jest",
+        "Webpack",
+        "Accessibility"
+      ],
+      "experience": [
+        {
+          "company": "Stripe",
+          "title": "Frontend Engineer",
+          "startDate": "2022-03-01",
+          "current": true,
+          "description": "Building payment UI components used by millions of merchants. Led migration from Flow to TypeScript across 200+ components. Reduced bundle size by 34% through code splitting and lazy loading.",
+          "location": "San Francisco, CA"
+        },
+        {
+          "company": "Airbnb",
+          "title": "Software Engineer",
+          "startDate": "2019-06-01",
+          "endDate": "2022-02-28",
+          "current": false,
+          "description": "Worked on the Experiences booking flow. Built real-time availability calendar with complex timezone handling. Mentored 2 junior engineers.",
+          "location": "San Francisco, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "UC Berkeley",
+          "degree": "BS",
+          "field": "Computer Science",
+          "graduationYear": 2019,
+          "gpa": 3.7
+        }
+      ],
+      "source": "linkedin",
+      "appliedAt": "2026-01-20T14:30:00Z",
+      "notes": [],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-20T14:30:00Z",
+          "description": "Sourced via LinkedIn by Sarah Chen",
+          "actorId": "tm-001"
+        }
+      ],
+      "tags": [
+        "strong-frontend",
+        "stripe-experience",
+        "sourced"
+      ],
+      "linkedin_profile_id": "li-001",
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-001"
+    },
+    {
+      "id": "cand-002",
+      "firstName": "Jamie",
+      "lastName": "Chen",
+      "email": "jamie.chen@protonmail.com",
+      "phone": "+1-650-555-0102",
+      "location": "Palo Alto, CA",
+      "currentTitle": "Senior Software Engineer",
+      "currentCompany": "Google",
+      "yearsOfExperience": 9,
+      "skills": [
+        "Go",
+        "Python",
+        "Kubernetes",
+        "gRPC",
+        "PostgreSQL",
+        "Redis",
+        "Terraform",
+        "System Design"
+      ],
+      "experience": [
+        {
+          "company": "Google",
+          "title": "Senior Software Engineer",
+          "startDate": "2020-01-15",
+          "current": true,
+          "description": "Tech lead for Cloud Spanner's query optimization team. Designed and shipped adaptive query execution that improved p99 latency by 40%. Authored 3 design docs adopted org-wide.",
+          "location": "Mountain View, CA"
+        },
+        {
+          "company": "Dropbox",
+          "title": "Software Engineer",
+          "startDate": "2017-03-01",
+          "endDate": "2019-12-31",
+          "current": false,
+          "description": "Built the file sync conflict resolution system. Migrated core storage service from Python to Go, achieving 5x throughput improvement.",
+          "location": "San Francisco, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "Stanford University",
+          "degree": "MS",
+          "field": "Computer Science",
+          "graduationYear": 2017
+        },
+        {
+          "institution": "University of Washington",
+          "degree": "BS",
+          "field": "Computer Science",
+          "graduationYear": 2015,
+          "gpa": 3.85
+        }
+      ],
+      "source": "linkedin",
+      "appliedAt": "2026-01-18T09:15:00Z",
+      "notes": [],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-18T09:15:00Z",
+          "description": "Sourced via LinkedIn by Sarah Chen",
+          "actorId": "tm-001"
+        }
+      ],
+      "tags": [
+        "staff-potential",
+        "google-experience",
+        "systems-expert",
+        "sourced"
+      ],
+      "linkedin_profile_id": "li-002",
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-002"
+    },
+    {
+      "id": "cand-003",
+      "firstName": "Morgan",
+      "lastName": "Taylor",
+      "email": "morgan.taylor@outlook.com",
+      "phone": "+1-510-555-0103",
+      "location": "Oakland, CA",
+      "currentTitle": "Senior Frontend Developer",
+      "currentCompany": "Figma",
+      "yearsOfExperience": 7,
+      "skills": [
+        "React",
+        "TypeScript",
+        "WebGL",
+        "Canvas API",
+        "Performance",
+        "Design Systems",
+        "Storybook",
+        "Playwright"
+      ],
+      "experience": [
+        {
+          "company": "Figma",
+          "title": "Senior Frontend Developer",
+          "startDate": "2021-08-01",
+          "current": true,
+          "description": "Core contributor to the Figma editor's rendering pipeline. Optimized WebGL layer compositing, reducing frame drops by 60% on complex files. Built the new auto-layout inspector panel.",
+          "location": "San Francisco, CA"
+        },
+        {
+          "company": "Shopify",
+          "title": "Frontend Developer",
+          "startDate": "2019-01-15",
+          "endDate": "2021-07-30",
+          "current": false,
+          "description": "Built Polaris design system components. Created the theme editor with live preview. Led accessibility audit resulting in WCAG 2.1 AA compliance.",
+          "location": "Remote"
+        }
+      ],
+      "education": [
+        {
+          "institution": "Carnegie Mellon University",
+          "degree": "BS",
+          "field": "Computer Science",
+          "graduationYear": 2018,
+          "gpa": 3.6
+        }
+      ],
+      "source": "careers_page",
+      "appliedAt": "2026-01-22T10:45:00Z",
+      "notes": [],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-22T10:45:00Z",
+          "description": "Applied via careers page"
+        }
+      ],
+      "tags": [
+        "webgl-experience",
+        "design-systems",
+        "figma"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-003"
+    },
+    {
+      "id": "cand-004",
+      "firstName": "Samira",
+      "lastName": "Patel",
+      "email": "samira.patel@gmail.com",
+      "phone": "+1-408-555-0104",
+      "location": "San Jose, CA",
+      "currentTitle": "Product Manager",
+      "currentCompany": "Notion",
+      "yearsOfExperience": 6,
+      "skills": [
+        "Product Strategy",
+        "User Research",
+        "SQL",
+        "A/B Testing",
+        "Roadmap Planning",
+        "Stakeholder Management",
+        "Agile",
+        "Data Analysis"
+      ],
+      "experience": [
+        {
+          "company": "Notion",
+          "title": "Product Manager",
+          "startDate": "2022-06-01",
+          "current": true,
+          "description": "Own the AI features roadmap including Notion AI assistant. Launched AI-powered writing tools to 30M+ users. Drove 22% increase in daily active usage through feature experimentation.",
+          "location": "San Francisco, CA"
+        },
+        {
+          "company": "Slack",
+          "title": "Associate Product Manager",
+          "startDate": "2020-02-01",
+          "endDate": "2022-05-31",
+          "current": false,
+          "description": "Shipped Slack Huddles from concept to GA. Managed cross-functional team of 8. Conducted 50+ user interviews to validate real-time audio feature demand.",
+          "location": "San Francisco, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Michigan",
+          "degree": "BS",
+          "field": "Information Science",
+          "graduationYear": 2019
+        }
+      ],
+      "source": "referral",
+      "appliedAt": "2026-01-23T16:00:00Z",
+      "notes": [
+        {
+          "id": "note-001",
+          "authorId": "tm-003",
+          "content": "Referred by Jake Morrison (Engineering). Strong AI product background — worth fast-tracking through screening.",
+          "createdAt": "2026-01-23T17:30:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-23T16:00:00Z",
+          "description": "Applied via referral from Jake Morrison"
+        },
+        {
+          "type": "note_added",
+          "timestamp": "2026-01-23T17:30:00Z",
+          "description": "David Kim added a note",
+          "actorId": "tm-003"
+        }
+      ],
+      "tags": [
+        "referral",
+        "ai-product-experience",
+        "notion"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-004"
+    },
+    {
+      "id": "cand-005",
+      "firstName": "Jordan",
+      "lastName": "Lee",
+      "email": "jordan.lee.design@gmail.com",
+      "phone": "+1-323-555-0105",
+      "location": "Los Angeles, CA",
+      "currentTitle": "UX Designer",
+      "currentCompany": "Spotify",
+      "yearsOfExperience": 5,
+      "skills": [
+        "Figma",
+        "User Research",
+        "Prototyping",
+        "Interaction Design",
+        "Design Systems",
+        "Motion Design",
+        "Usability Testing",
+        "Information Architecture"
+      ],
+      "experience": [
+        {
+          "company": "Spotify",
+          "title": "UX Designer",
+          "startDate": "2022-01-10",
+          "current": true,
+          "description": "Lead designer for the podcast discovery experience. Redesigned search results page increasing engagement by 18%. Created motion design language for transitions between views.",
+          "location": "Remote (Los Angeles)"
+        },
+        {
+          "company": "Adobe",
+          "title": "UX Designer",
+          "startDate": "2020-06-01",
+          "endDate": "2021-12-31",
+          "current": false,
+          "description": "Contributed to Adobe XD's collaboration features. Designed real-time cursor presence and commenting system. Conducted user research across 3 continents.",
+          "location": "San Jose, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "ArtCenter College of Design",
+          "degree": "BFA",
+          "field": "Interaction Design",
+          "graduationYear": 2020
+        }
+      ],
+      "source": "careers_page",
+      "appliedAt": "2026-01-24T11:20:00Z",
+      "notes": [],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-24T11:20:00Z",
+          "description": "Applied via careers page"
+        }
+      ],
+      "tags": [
+        "motion-design",
+        "voice-ui-interest",
+        "remote-ok"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-005"
+    },
+    {
+      "id": "cand-006",
+      "firstName": "Casey",
+      "lastName": "Nguyen",
+      "email": "casey.nguyen@yahoo.com",
+      "phone": "+1-206-555-0106",
+      "location": "Seattle, WA",
+      "currentTitle": "Backend Engineer",
+      "currentCompany": "Amazon",
+      "yearsOfExperience": 10,
+      "skills": [
+        "Java",
+        "Python",
+        "AWS",
+        "DynamoDB",
+        "Microservices",
+        "CI/CD",
+        "System Design",
+        "Mentoring"
+      ],
+      "experience": [
+        {
+          "company": "Amazon",
+          "title": "Senior SDE",
+          "startDate": "2019-04-01",
+          "current": true,
+          "description": "Tech lead for order fulfillment prediction service handling 50K RPS. Designed event-driven architecture reducing order processing latency by 35%. Promoted from SDE II to Senior in 18 months.",
+          "location": "Seattle, WA"
+        },
+        {
+          "company": "Microsoft",
+          "title": "Software Engineer II",
+          "startDate": "2016-07-01",
+          "endDate": "2019-03-31",
+          "current": false,
+          "description": "Azure Functions team. Built the durable functions orchestration engine. Contributed to the open-source Azure SDK for Python.",
+          "location": "Redmond, WA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Washington",
+          "degree": "BS",
+          "field": "Computer Science",
+          "graduationYear": 2016,
+          "gpa": 3.5
+        }
+      ],
+      "source": "careers_page",
+      "appliedAt": "2026-01-19T08:00:00Z",
+      "notes": [
+        {
+          "id": "note-002",
+          "authorId": "tm-001",
+          "content": "Strong backend profile but primarily Java — we need Go/Python. Moving to screening to assess language flexibility.",
+          "createdAt": "2026-01-21T10:00:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-19T08:00:00Z",
+          "description": "Applied via careers page"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-21T10:00:00Z",
+          "description": "Moved to Screening by Sarah Chen",
+          "actorId": "tm-001"
+        }
+      ],
+      "tags": [
+        "amazon-experience",
+        "java-heavy",
+        "needs-language-assessment"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-006"
+    },
+    {
+      "id": "cand-007",
+      "firstName": "Priya",
+      "lastName": "Sharma",
+      "email": "priya.sharma.data@gmail.com",
+      "phone": "+1-415-555-0107",
+      "location": "San Francisco, CA",
+      "currentTitle": "Data Engineer",
+      "currentCompany": "Databricks",
+      "yearsOfExperience": 4,
+      "skills": [
+        "Python",
+        "Spark",
+        "SQL",
+        "Airflow",
+        "dbt",
+        "Snowflake",
+        "Kafka",
+        "Data Modeling"
+      ],
+      "experience": [
+        {
+          "company": "Databricks",
+          "title": "Data Engineer",
+          "startDate": "2023-01-15",
+          "current": true,
+          "description": "Building internal data pipelines for product analytics. Designed a real-time feature store serving ML models at sub-10ms latency. Migrated 40+ batch jobs to streaming with Structured Streaming.",
+          "location": "San Francisco, CA"
+        },
+        {
+          "company": "Lyft",
+          "title": "Junior Data Engineer",
+          "startDate": "2021-06-01",
+          "endDate": "2022-12-31",
+          "current": false,
+          "description": "Built ETL pipelines for rider/driver matching analytics. Maintained Airflow DAGs processing 2TB daily. Created data quality monitoring dashboards.",
+          "location": "San Francisco, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "Georgia Institute of Technology",
+          "degree": "MS",
+          "field": "Computer Science (Specialization: Machine Learning)",
+          "graduationYear": 2021
+        },
+        {
+          "institution": "University of Mumbai",
+          "degree": "BE",
+          "field": "Computer Engineering",
+          "graduationYear": 2019
+        }
+      ],
+      "source": "careers_page",
+      "appliedAt": "2026-01-21T13:45:00Z",
+      "notes": [
+        {
+          "id": "note-003",
+          "authorId": "tm-001",
+          "content": "Great Spark/streaming experience. Exactly what we need for the data platform role. Resume looks strong — moving to screening.",
+          "createdAt": "2026-01-22T09:00:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-21T13:45:00Z",
+          "description": "Applied via careers page"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-22T09:00:00Z",
+          "description": "Moved to Screening by Sarah Chen",
+          "actorId": "tm-001"
+        }
+      ],
+      "tags": [
+        "databricks-experience",
+        "streaming-expert",
+        "ml-background"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-007"
+    },
+    {
+      "id": "cand-008",
+      "firstName": "Taylor",
+      "lastName": "Martinez",
+      "email": "taylor.martinez@gmail.com",
+      "phone": "+1-415-555-0108",
+      "location": "San Francisco, CA",
+      "currentTitle": "Frontend Engineer II",
+      "currentCompany": "Meta",
+      "yearsOfExperience": 5,
+      "skills": [
+        "React",
+        "TypeScript",
+        "React Native",
+        "GraphQL",
+        "Relay",
+        "Performance Profiling",
+        "A11y",
+        "Jest"
+      ],
+      "experience": [
+        {
+          "company": "Meta",
+          "title": "Frontend Engineer II",
+          "startDate": "2021-09-01",
+          "current": true,
+          "description": "Working on Instagram's Reels editing tools. Built the effects preview system handling 60fps rendering. Optimized React component tree reducing re-renders by 45% on the main feed.",
+          "location": "Menlo Park, CA"
+        },
+        {
+          "company": "Twilio",
+          "title": "Software Engineer",
+          "startDate": "2020-01-15",
+          "endDate": "2021-08-31",
+          "current": false,
+          "description": "Built Flex digital channels UI. Created a component library used by 15+ internal teams. Implemented real-time WebSocket message delivery with optimistic updates.",
+          "location": "San Francisco, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "UCLA",
+          "degree": "BS",
+          "field": "Computer Science",
+          "graduationYear": 2020,
+          "gpa": 3.65
+        }
+      ],
+      "source": "linkedin",
+      "appliedAt": "2026-01-17T11:00:00Z",
+      "notes": [
+        {
+          "id": "note-004",
+          "authorId": "tm-001",
+          "content": "Strong React experience at Meta scale. Phone screen went well — clear communicator, enthusiastic about our mission.",
+          "createdAt": "2026-01-28T15:00:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-17T11:00:00Z",
+          "description": "Sourced via LinkedIn by Sarah Chen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-20T09:00:00Z",
+          "description": "Moved to Applied",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-22T14:00:00Z",
+          "description": "Moved to Screening",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "interview_scheduled",
+          "timestamp": "2026-01-24T10:00:00Z",
+          "description": "Phone screen scheduled via GoodTime",
+          "actorId": "tm-005"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-27T09:00:00Z",
+          "description": "Moved to Phone Screen",
+          "actorId": "tm-001"
+        }
+      ],
+      "tags": [
+        "meta-experience",
+        "react-expert",
+        "performance"
+      ],
+      "linkedin_profile_id": "li-008",
+      "interview_ids": [
+        "gt-001"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-008"
+    },
+    {
+      "id": "cand-009",
+      "firstName": "Chris",
+      "lastName": "Anderson",
+      "email": "chris.anderson.dev@gmail.com",
+      "phone": "+1-503-555-0109",
+      "location": "Portland, OR",
+      "currentTitle": "Software Engineer III",
+      "currentCompany": "Netflix",
+      "yearsOfExperience": 8,
+      "skills": [
+        "Java",
+        "Python",
+        "Microservices",
+        "Cassandra",
+        "Kafka",
+        "Spring Boot",
+        "Docker",
+        "AWS"
+      ],
+      "experience": [
+        {
+          "company": "Netflix",
+          "title": "Software Engineer III",
+          "startDate": "2021-03-01",
+          "current": true,
+          "description": "Content delivery platform team. Designed the adaptive bitrate switching algorithm backend. Built cache invalidation system reducing stale content by 99.7%. On-call for systems serving 200M+ subscribers.",
+          "location": "Remote (Portland)"
+        },
+        {
+          "company": "Twitter",
+          "title": "Software Engineer",
+          "startDate": "2018-06-01",
+          "endDate": "2021-02-28",
+          "current": false,
+          "description": "Timeline ranking service. Optimized real-time feature computation pipeline reducing latency from 50ms to 12ms. Built A/B testing framework for ranking model experiments.",
+          "location": "San Francisco, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "Oregon State University",
+          "degree": "BS",
+          "field": "Computer Science",
+          "graduationYear": 2018,
+          "gpa": 3.4
+        }
+      ],
+      "source": "linkedin",
+      "appliedAt": "2026-01-16T14:00:00Z",
+      "notes": [
+        {
+          "id": "note-005",
+          "authorId": "tm-001",
+          "content": "Netflix backend pedigree is solid. Java-heavy but says he's been writing Python for side projects. Phone screen scheduled.",
+          "createdAt": "2026-01-25T11:00:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-16T14:00:00Z",
+          "description": "Sourced via LinkedIn by Sarah Chen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-19T10:00:00Z",
+          "description": "Moved to Applied",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-23T09:00:00Z",
+          "description": "Moved to Screening",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-28T09:00:00Z",
+          "description": "Moved to Phone Screen",
+          "actorId": "tm-001"
+        }
+      ],
+      "tags": [
+        "netflix-experience",
+        "distributed-systems",
+        "java-primary"
+      ],
+      "linkedin_profile_id": "li-009",
+      "interview_ids": [
+        "gt-002"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-009"
+    },
+    {
+      "id": "cand-010",
+      "firstName": "Nina",
+      "lastName": "Rodriguez",
+      "email": "nina.rodriguez@gmail.com",
+      "phone": "+1-415-555-0110",
+      "location": "San Francisco, CA",
+      "currentTitle": "Senior Product Manager",
+      "currentCompany": "Salesforce",
+      "yearsOfExperience": 7,
+      "skills": [
+        "Product Strategy",
+        "AI/ML Products",
+        "Enterprise SaaS",
+        "User Research",
+        "SQL",
+        "Roadmap Planning",
+        "Cross-functional Leadership",
+        "Go-to-Market"
+      ],
+      "experience": [
+        {
+          "company": "Salesforce",
+          "title": "Senior Product Manager",
+          "startDate": "2021-10-01",
+          "current": true,
+          "description": "Leading Einstein AI features for Sales Cloud. Shipped predictive lead scoring used by 50K+ orgs. Defined the conversational AI strategy for Einstein Copilot.",
+          "location": "San Francisco, CA"
+        },
+        {
+          "company": "Palantir",
+          "title": "Product Manager",
+          "startDate": "2019-01-15",
+          "endDate": "2021-09-30",
+          "current": false,
+          "description": "Foundry platform. Managed data transformation product used by Fortune 500 clients. Led 3 enterprise deployments from scoping to production.",
+          "location": "Palo Alto, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "MIT",
+          "degree": "BS",
+          "field": "Computer Science and Economics",
+          "graduationYear": 2018
+        }
+      ],
+      "source": "referral",
+      "appliedAt": "2026-01-22T09:30:00Z",
+      "notes": [
+        {
+          "id": "note-006",
+          "authorId": "tm-003",
+          "content": "Very strong AI product experience. Salesforce Einstein background is directly relevant. Phone screen was excellent — she really gets LLM product challenges.",
+          "createdAt": "2026-02-01T14:00:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-22T09:30:00Z",
+          "description": "Applied via referral from Lisa Wong (PM)"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-24T10:00:00Z",
+          "description": "Moved to Screening by Sarah Chen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-29T09:00:00Z",
+          "description": "Moved to Phone Screen",
+          "actorId": "tm-001"
+        }
+      ],
+      "tags": [
+        "referral",
+        "ai-product-expert",
+        "enterprise-saas",
+        "strong-candidate"
+      ],
+      "linkedin_profile_id": "li-010",
+      "interview_ids": [
+        "gt-003"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-010"
+    },
+    {
+      "id": "cand-011",
+      "firstName": "Sam",
+      "lastName": "Wilson",
+      "email": "sam.wilson.eng@gmail.com",
+      "phone": "+1-415-555-0111",
+      "location": "San Francisco, CA",
+      "currentTitle": "Senior Frontend Engineer",
+      "currentCompany": "Vercel",
+      "yearsOfExperience": 7,
+      "skills": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Node.js",
+        "Tailwind CSS",
+        "Performance",
+        "Design Systems",
+        "Testing"
+      ],
+      "experience": [
+        {
+          "company": "Vercel",
+          "title": "Senior Frontend Engineer",
+          "startDate": "2022-05-01",
+          "current": true,
+          "description": "Core contributor to Next.js App Router. Built the new developer dashboard with real-time deployment status. Optimized Server Components rendering reducing TTFB by 50%.",
+          "location": "Remote (SF)"
+        },
+        {
+          "company": "Coinbase",
+          "title": "Frontend Engineer",
+          "startDate": "2019-09-01",
+          "endDate": "2022-04-30",
+          "current": false,
+          "description": "Trade execution UI. Built the real-time order book with WebSocket streaming. Created Coinbase's React component library used across 8 products.",
+          "location": "San Francisco, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Michigan",
+          "degree": "BS",
+          "field": "Computer Science",
+          "graduationYear": 2019,
+          "gpa": 3.75
+        }
+      ],
+      "source": "linkedin",
+      "appliedAt": "2026-01-15T10:00:00Z",
+      "notes": [
+        {
+          "id": "note-007",
+          "authorId": "tm-001",
+          "content": "Vercel/Next.js experience is gold for this role. Passed phone screen with flying colors — deep React knowledge.",
+          "createdAt": "2026-01-28T16:00:00Z",
+          "visibility": "team"
+        },
+        {
+          "id": "note-008",
+          "authorId": "tm-004",
+          "content": "HackerRank score 95/100 — one of the best we've seen. Strong problem-solving, clean code.",
+          "createdAt": "2026-02-01T10:00:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-15T10:00:00Z",
+          "description": "Sourced via LinkedIn by Sarah Chen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-17T09:00:00Z",
+          "description": "Moved to Applied",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-20T09:00:00Z",
+          "description": "Moved to Screening",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-23T09:00:00Z",
+          "description": "Moved to Phone Screen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "score_submitted",
+          "timestamp": "2026-02-01T10:00:00Z",
+          "description": "HackerRank assessment completed: 95/100",
+          "actorId": "tm-004"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-02-01T14:00:00Z",
+          "description": "Moved to Technical",
+          "actorId": "tm-001"
+        }
+      ],
+      "tags": [
+        "vercel-experience",
+        "next-js-expert",
+        "top-scorer",
+        "strong-candidate"
+      ],
+      "linkedin_profile_id": "li-011",
+      "assessment_id": "ha-004",
+      "interview_ids": [
+        "gt-004",
+        "gt-005"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-011"
+    },
+    {
+      "id": "cand-012",
+      "firstName": "Emma",
+      "lastName": "Davis",
+      "email": "emma.davis@outlook.com",
+      "phone": "+1-510-555-0112",
+      "location": "Berkeley, CA",
+      "currentTitle": "Staff Engineer",
+      "currentCompany": "Datadog",
+      "yearsOfExperience": 10,
+      "skills": [
+        "Go",
+        "Python",
+        "Kubernetes",
+        "Distributed Tracing",
+        "PostgreSQL",
+        "gRPC",
+        "Event Sourcing",
+        "Team Leadership"
+      ],
+      "experience": [
+        {
+          "company": "Datadog",
+          "title": "Staff Engineer",
+          "startDate": "2021-01-15",
+          "current": true,
+          "description": "Architect for the distributed tracing pipeline processing 10B+ spans/day. Designed the sampling algorithm reducing storage costs by 60% while maintaining trace completeness. Managing team of 5 engineers.",
+          "location": "Remote (Berkeley)"
+        },
+        {
+          "company": "Uber",
+          "title": "Senior Engineer",
+          "startDate": "2018-03-01",
+          "endDate": "2020-12-31",
+          "current": false,
+          "description": "Marketplace pricing team. Built the surge pricing calculation service handling 1M+ ride requests/minute. Led migration from monolith to microservices architecture.",
+          "location": "San Francisco, CA"
+        },
+        {
+          "company": "Square",
+          "title": "Software Engineer",
+          "startDate": "2016-06-01",
+          "endDate": "2018-02-28",
+          "current": false,
+          "description": "Payment processing infrastructure. Built real-time fraud detection pipeline. Achieved 99.99% uptime for card authorization service.",
+          "location": "San Francisco, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "MIT",
+          "degree": "MEng",
+          "field": "Electrical Engineering and Computer Science",
+          "graduationYear": 2016
+        },
+        {
+          "institution": "MIT",
+          "degree": "BS",
+          "field": "Computer Science",
+          "graduationYear": 2015,
+          "gpa": 3.9
+        }
+      ],
+      "source": "linkedin",
+      "appliedAt": "2026-01-15T16:30:00Z",
+      "notes": [
+        {
+          "id": "note-009",
+          "authorId": "tm-002",
+          "content": "Incredible background — Datadog, Uber, Square. This is the staff-level hire we need. HackerRank 92/100. Let's move fast before she gets other offers.",
+          "createdAt": "2026-02-02T09:00:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-15T16:30:00Z",
+          "description": "Sourced via LinkedIn by Sarah Chen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-18T09:00:00Z",
+          "description": "Moved to Applied",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-21T09:00:00Z",
+          "description": "Moved to Screening",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-24T09:00:00Z",
+          "description": "Moved to Phone Screen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "score_submitted",
+          "timestamp": "2026-02-02T09:00:00Z",
+          "description": "HackerRank assessment completed: 92/100"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-02-02T14:00:00Z",
+          "description": "Moved to Technical",
+          "actorId": "tm-001"
+        }
+      ],
+      "tags": [
+        "staff-level",
+        "distributed-systems",
+        "top-candidate",
+        "urgent"
+      ],
+      "linkedin_profile_id": "li-012",
+      "assessment_id": "ha-005",
+      "interview_ids": [
+        "gt-006"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-012"
+    },
+    {
+      "id": "cand-013",
+      "firstName": "Liam",
+      "lastName": "Brown",
+      "email": "liam.brown.data@gmail.com",
+      "phone": "+1-415-555-0113",
+      "location": "San Francisco, CA",
+      "currentTitle": "Senior Data Engineer",
+      "currentCompany": "Airbnb",
+      "yearsOfExperience": 6,
+      "skills": [
+        "Python",
+        "Spark",
+        "Flink",
+        "SQL",
+        "Airflow",
+        "Kafka",
+        "AWS",
+        "Data Modeling",
+        "dbt"
+      ],
+      "experience": [
+        {
+          "company": "Airbnb",
+          "title": "Senior Data Engineer",
+          "startDate": "2022-02-01",
+          "current": true,
+          "description": "Search & ranking data platform. Built real-time feature pipeline serving search ranking models. Designed data quality framework catching 99.5% of schema drift issues before production.",
+          "location": "San Francisco, CA"
+        },
+        {
+          "company": "Stripe",
+          "title": "Data Engineer",
+          "startDate": "2020-01-15",
+          "endDate": "2022-01-31",
+          "current": false,
+          "description": "Financial data platform. Built compliant data pipelines for regulatory reporting. Created self-service analytics platform used by 200+ analysts.",
+          "location": "San Francisco, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "UC San Diego",
+          "degree": "MS",
+          "field": "Data Science",
+          "graduationYear": 2020
+        },
+        {
+          "institution": "UC San Diego",
+          "degree": "BS",
+          "field": "Mathematics",
+          "graduationYear": 2018
+        }
+      ],
+      "source": "direct",
+      "appliedAt": "2026-01-20T08:30:00Z",
+      "notes": [
+        {
+          "id": "note-010",
+          "authorId": "tm-001",
+          "content": "Airbnb + Stripe data engineering background is very strong. HackerRank 88/100 — solid performer. Moving to technical.",
+          "createdAt": "2026-02-01T16:00:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-20T08:30:00Z",
+          "description": "Applied directly via email"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-22T09:00:00Z",
+          "description": "Moved to Screening by Sarah Chen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-25T09:00:00Z",
+          "description": "Moved to Phone Screen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "score_submitted",
+          "timestamp": "2026-02-01T16:00:00Z",
+          "description": "HackerRank assessment completed: 88/100"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-02-02T09:00:00Z",
+          "description": "Moved to Technical",
+          "actorId": "tm-001"
+        }
+      ],
+      "tags": [
+        "airbnb-experience",
+        "real-time-data",
+        "strong-data-eng"
+      ],
+      "assessment_id": "ha-006",
+      "interview_ids": [
+        "gt-007"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-013"
+    },
+    {
+      "id": "cand-014",
+      "firstName": "Olivia",
+      "lastName": "Martinez",
+      "email": "olivia.martinez.ux@gmail.com",
+      "phone": "+1-212-555-0114",
+      "location": "New York, NY",
+      "currentTitle": "Lead UX Designer",
+      "currentCompany": "Figma",
+      "yearsOfExperience": 8,
+      "skills": [
+        "Figma",
+        "Design Systems",
+        "User Research",
+        "Prototyping",
+        "Accessibility",
+        "Voice UI",
+        "Motion Design",
+        "Workshop Facilitation"
+      ],
+      "experience": [
+        {
+          "company": "Figma",
+          "title": "Lead UX Designer",
+          "startDate": "2021-06-01",
+          "current": true,
+          "description": "Leading design for FigJam collaboration features. Designed the AI-powered widget system. Created Figma's accessibility guidelines adopted company-wide. Manages 3 designers.",
+          "location": "New York, NY"
+        },
+        {
+          "company": "Google",
+          "title": "Senior UX Designer",
+          "startDate": "2018-08-01",
+          "endDate": "2021-05-31",
+          "current": false,
+          "description": "Google Assistant voice interaction design. Defined conversation design patterns for smart home controls. Led the visual identity refresh for Assistant on mobile.",
+          "location": "New York, NY"
+        }
+      ],
+      "education": [
+        {
+          "institution": "Rhode Island School of Design",
+          "degree": "MFA",
+          "field": "Graphic Design",
+          "graduationYear": 2018
+        },
+        {
+          "institution": "NYU",
+          "degree": "BA",
+          "field": "Computer Science",
+          "graduationYear": 2016
+        }
+      ],
+      "source": "linkedin",
+      "appliedAt": "2026-01-18T15:00:00Z",
+      "notes": [
+        {
+          "id": "note-011",
+          "authorId": "tm-003",
+          "content": "Perfect background for our voice-first UI vision. Google Assistant experience + Figma design systems. Onsite scheduled — let's pull out all the stops.",
+          "createdAt": "2026-02-03T10:00:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-18T15:00:00Z",
+          "description": "Sourced via LinkedIn by Sarah Chen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-20T09:00:00Z",
+          "description": "Moved to Applied",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-23T09:00:00Z",
+          "description": "Moved to Screening",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-27T09:00:00Z",
+          "description": "Moved to Phone Screen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-31T09:00:00Z",
+          "description": "Moved to Technical",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-02-03T09:00:00Z",
+          "description": "Moved to Onsite",
+          "actorId": "tm-003"
+        }
+      ],
+      "tags": [
+        "voice-ui-expert",
+        "google-assistant",
+        "design-lead",
+        "top-candidate"
+      ],
+      "linkedin_profile_id": "li-014",
+      "interview_ids": [
+        "gt-008",
+        "gt-009"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-014"
+    },
+    {
+      "id": "cand-015",
+      "firstName": "Marcus",
+      "lastName": "Thompson",
+      "email": "marcus.thompson@gmail.com",
+      "phone": "+1-415-555-0115",
+      "location": "San Francisco, CA",
+      "currentTitle": "Senior Data Engineer",
+      "currentCompany": "Snowflake",
+      "yearsOfExperience": 7,
+      "skills": [
+        "Python",
+        "SQL",
+        "Spark",
+        "Snowflake",
+        "dbt",
+        "Airflow",
+        "Terraform",
+        "Data Governance"
+      ],
+      "experience": [
+        {
+          "company": "Snowflake",
+          "title": "Senior Data Engineer",
+          "startDate": "2021-04-01",
+          "current": true,
+          "description": "Internal data platform team. Designed the self-service data catalog used by 500+ employees. Built automated data lineage tracking across 300+ pipelines.",
+          "location": "San Mateo, CA"
+        },
+        {
+          "company": "LinkedIn",
+          "title": "Data Engineer",
+          "startDate": "2019-01-15",
+          "endDate": "2021-03-31",
+          "current": false,
+          "description": "Ads targeting data platform. Built real-time audience segmentation pipeline processing 100M+ events/day. Implemented GDPR-compliant data retention policies.",
+          "location": "Sunnyvale, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "Howard University",
+          "degree": "BS",
+          "field": "Computer Science",
+          "graduationYear": 2019,
+          "gpa": 3.6
+        }
+      ],
+      "source": "careers_page",
+      "appliedAt": "2026-01-16T10:00:00Z",
+      "notes": [
+        {
+          "id": "note-012",
+          "authorId": "tm-002",
+          "content": "Excellent candidate. Strong technical interviews across the board. Offer approved — sending via AdobeSign.",
+          "createdAt": "2026-02-12T10:00:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-16T10:00:00Z",
+          "description": "Applied via careers page"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-18T09:00:00Z",
+          "description": "Moved to Screening",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-21T09:00:00Z",
+          "description": "Moved to Phone Screen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-25T09:00:00Z",
+          "description": "Moved to Technical",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-30T09:00:00Z",
+          "description": "Moved to Onsite",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-02-10T09:00:00Z",
+          "description": "Moved to Offer",
+          "actorId": "tm-002"
+        }
+      ],
+      "tags": [
+        "snowflake-experience",
+        "data-governance",
+        "offer-stage"
+      ],
+      "offer_id": "as-001",
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-015"
+    },
+    {
+      "id": "cand-016",
+      "firstName": "Sofia",
+      "lastName": "Garcia",
+      "email": "sofia.garcia@gmail.com",
+      "phone": "+1-415-555-0116",
+      "location": "San Francisco, CA",
+      "currentTitle": "Senior Frontend Engineer",
+      "currentCompany": "Linear",
+      "yearsOfExperience": 8,
+      "skills": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Zustand",
+        "WebSockets",
+        "Performance",
+        "Design Systems",
+        "Mentoring"
+      ],
+      "experience": [
+        {
+          "company": "Linear",
+          "title": "Senior Frontend Engineer",
+          "startDate": "2022-01-15",
+          "current": true,
+          "description": "Core product team. Built the real-time sync engine powering collaborative editing. Designed and shipped the new settings architecture. Reduced initial load time by 40% through progressive hydration.",
+          "location": "Remote (SF)"
+        },
+        {
+          "company": "Vercel",
+          "title": "Frontend Engineer",
+          "startDate": "2019-06-01",
+          "endDate": "2021-12-31",
+          "current": false,
+          "description": "Dashboard team. Built the deployment logs streaming UI. Created the domains management experience. Contributed to Next.js documentation.",
+          "location": "San Francisco, CA"
+        },
+        {
+          "company": "Segment",
+          "title": "Junior Frontend Developer",
+          "startDate": "2018-01-15",
+          "endDate": "2019-05-31",
+          "current": false,
+          "description": "Connections catalog UI. Built the source/destination configuration wizards. First engineering hire on the design systems team.",
+          "location": "San Francisco, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "Stanford University",
+          "degree": "BS",
+          "field": "Symbolic Systems",
+          "graduationYear": 2017,
+          "gpa": 3.8
+        }
+      ],
+      "source": "referral",
+      "appliedAt": "2026-01-10T09:00:00Z",
+      "notes": [
+        {
+          "id": "note-013",
+          "authorId": "tm-002",
+          "content": "Best frontend candidate I've interviewed in years. Deep understanding of React internals, great design sensibility, and strong opinions held loosely. Extending offer immediately.",
+          "createdAt": "2026-02-05T14:00:00Z",
+          "visibility": "team"
+        },
+        {
+          "id": "note-014",
+          "authorId": "tm-001",
+          "content": "Offer signed! Starting March 1st. 🎉",
+          "createdAt": "2026-02-12T16:00:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-10T09:00:00Z",
+          "description": "Applied via referral from Wei Zhang (Engineering)"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-12T09:00:00Z",
+          "description": "Moved to Screening",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-15T09:00:00Z",
+          "description": "Moved to Phone Screen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-20T09:00:00Z",
+          "description": "Moved to Technical",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-27T09:00:00Z",
+          "description": "Moved to Onsite",
+          "actorId": "tm-002"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-02-05T14:00:00Z",
+          "description": "Moved to Offer",
+          "actorId": "tm-002"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-02-12T16:00:00Z",
+          "description": "Moved to Hired — start date March 1",
+          "actorId": "tm-001"
+        }
+      ],
+      "tags": [
+        "linear-experience",
+        "real-time-ui",
+        "hired",
+        "referral"
+      ],
+      "offer_id": "as-002",
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-016"
+    },
+    {
+      "id": "cand-017",
+      "firstName": "Ryan",
+      "lastName": "O'Connor",
+      "email": "ryan.oconnor.eng@gmail.com",
+      "phone": "+1-628-555-0117",
+      "location": "San Francisco, CA",
+      "currentTitle": "Staff Software Engineer",
+      "currentCompany": "Cloudflare",
+      "yearsOfExperience": 11,
+      "skills": [
+        "Go",
+        "Rust",
+        "Distributed Systems",
+        "Network Programming",
+        "PostgreSQL",
+        "Protocol Design",
+        "Performance",
+        "Technical Leadership"
+      ],
+      "experience": [
+        {
+          "company": "Cloudflare",
+          "title": "Staff Software Engineer",
+          "startDate": "2020-06-01",
+          "current": true,
+          "description": "Workers runtime team. Designed the isolate scheduling system handling 10M+ requests/second. Built the edge-side KV storage layer. Led the Rust migration for performance-critical paths.",
+          "location": "San Francisco, CA"
+        },
+        {
+          "company": "HashiCorp",
+          "title": "Senior Engineer",
+          "startDate": "2017-03-01",
+          "endDate": "2020-05-31",
+          "current": false,
+          "description": "Consul team. Designed service mesh connect proxy. Built the intention-based authorization system. Core contributor to Consul's Raft implementation.",
+          "location": "San Francisco, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "Georgia Tech",
+          "degree": "MS",
+          "field": "Computer Science (Networking)",
+          "graduationYear": 2015
+        },
+        {
+          "institution": "Boston University",
+          "degree": "BS",
+          "field": "Computer Engineering",
+          "graduationYear": 2013
+        }
+      ],
+      "source": "direct",
+      "appliedAt": "2026-01-08T14:00:00Z",
+      "notes": [
+        {
+          "id": "note-015",
+          "authorId": "tm-002",
+          "content": "Exceptional systems engineer. Cloudflare + HashiCorp pedigree is exactly what we need. All interviewers gave strong yes. Offer accepted — starting March 15.",
+          "createdAt": "2026-02-08T11:00:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-08T14:00:00Z",
+          "description": "Applied directly"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-10T09:00:00Z",
+          "description": "Moved to Screening",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-13T09:00:00Z",
+          "description": "Moved to Phone Screen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-17T09:00:00Z",
+          "description": "Moved to Technical",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-24T09:00:00Z",
+          "description": "Moved to Onsite",
+          "actorId": "tm-002"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-02-03T09:00:00Z",
+          "description": "Moved to Offer",
+          "actorId": "tm-002"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-02-08T11:00:00Z",
+          "description": "Moved to Hired — start date March 15",
+          "actorId": "tm-001"
+        }
+      ],
+      "tags": [
+        "staff-engineer",
+        "go-expert",
+        "systems-design",
+        "hired"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-017"
+    },
+    {
+      "id": "cand-018",
+      "firstName": "Maya",
+      "lastName": "Johnson",
+      "email": "maya.johnson.pm@gmail.com",
+      "phone": "+1-415-555-0118",
+      "location": "San Francisco, CA",
+      "currentTitle": "Product Manager",
+      "currentCompany": "Asana",
+      "yearsOfExperience": 4,
+      "skills": [
+        "Product Management",
+        "Agile",
+        "User Research",
+        "SQL",
+        "Roadmap Planning",
+        "Stakeholder Management"
+      ],
+      "experience": [
+        {
+          "company": "Asana",
+          "title": "Product Manager",
+          "startDate": "2022-08-01",
+          "current": true,
+          "description": "Workflow automation features. Launched rule builder used by 100K+ teams. Managed roadmap for Rules, Forms, and Integrations.",
+          "location": "San Francisco, CA"
+        },
+        {
+          "company": "Zendesk",
+          "title": "Associate Product Manager",
+          "startDate": "2021-01-15",
+          "endDate": "2022-07-31",
+          "current": false,
+          "description": "Support ticketing product. Shipped automated routing based on topic classification. Ran beta program with 50 enterprise customers.",
+          "location": "San Francisco, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "UC Berkeley",
+          "degree": "BA",
+          "field": "Business Administration",
+          "graduationYear": 2021
+        }
+      ],
+      "source": "careers_page",
+      "appliedAt": "2026-01-25T09:00:00Z",
+      "notes": [
+        {
+          "id": "note-016",
+          "authorId": "tm-003",
+          "content": "Good product fundamentals but lacks AI/ML product experience which is critical for this role. The job requires someone who deeply understands LLM capabilities and limitations. Rejecting.",
+          "createdAt": "2026-02-05T15:00:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-25T09:00:00Z",
+          "description": "Applied via careers page"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-27T09:00:00Z",
+          "description": "Moved to Screening",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-30T09:00:00Z",
+          "description": "Moved to Phone Screen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-02-05T15:00:00Z",
+          "description": "Rejected after phone screen — insufficient AI/ML product experience",
+          "actorId": "tm-003"
+        }
+      ],
+      "tags": [
+        "rejected",
+        "no-ai-experience"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-018"
+    },
+    {
+      "id": "cand-019",
+      "firstName": "Kevin",
+      "lastName": "Park",
+      "email": "kevin.park.dev@gmail.com",
+      "phone": "+1-408-555-0119",
+      "location": "Cupertino, CA",
+      "currentTitle": "Frontend Developer",
+      "currentCompany": "Apple",
+      "yearsOfExperience": 5,
+      "skills": [
+        "React",
+        "Swift",
+        "TypeScript",
+        "UIKit",
+        "CSS",
+        "Accessibility",
+        "Testing"
+      ],
+      "experience": [
+        {
+          "company": "Apple",
+          "title": "Frontend Developer",
+          "startDate": "2021-09-01",
+          "current": true,
+          "description": "Apple Music web player team. Built the lyrics sync display. Worked on cross-platform component library shared between web and native.",
+          "location": "Cupertino, CA"
+        },
+        {
+          "company": "Samsung",
+          "title": "Web Developer",
+          "startDate": "2020-02-01",
+          "endDate": "2021-08-31",
+          "current": false,
+          "description": "SmartThings web dashboard. Built device management UI. Implemented real-time device status updates.",
+          "location": "Mountain View, CA"
+        }
+      ],
+      "education": [
+        {
+          "institution": "San Jose State University",
+          "degree": "BS",
+          "field": "Software Engineering",
+          "graduationYear": 2020,
+          "gpa": 3.3
+        }
+      ],
+      "source": "careers_page",
+      "appliedAt": "2026-01-19T14:30:00Z",
+      "notes": [
+        {
+          "id": "note-017",
+          "authorId": "tm-004",
+          "content": "Technically competent but struggled in the behavioral round. Couldn't clearly articulate past decisions or trade-offs. Communication style was very guarded — team expressed concerns about collaboration.",
+          "createdAt": "2026-02-06T11:00:00Z",
+          "visibility": "team"
+        },
+        {
+          "id": "note-018",
+          "authorId": "tm-002",
+          "content": "Agreeing with Priya's assessment. Technical skills are fine but this is a senior role that requires strong communication. Pass.",
+          "createdAt": "2026-02-06T14:00:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-19T14:30:00Z",
+          "description": "Applied via careers page"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-21T09:00:00Z",
+          "description": "Moved to Screening",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-24T09:00:00Z",
+          "description": "Moved to Phone Screen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-28T09:00:00Z",
+          "description": "Moved to Technical",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-02-03T09:00:00Z",
+          "description": "Moved to Onsite",
+          "actorId": "tm-002"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-02-06T14:00:00Z",
+          "description": "Rejected after onsite — communication concerns in behavioral round",
+          "actorId": "tm-002"
+        }
+      ],
+      "tags": [
+        "rejected",
+        "communication-concerns"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-019"
+    },
+    {
+      "id": "cand-020",
+      "firstName": "Isabel",
+      "lastName": "Fernandez",
+      "email": "isabel.fernandez.ux@gmail.com",
+      "phone": "+1-415-555-0120",
+      "location": "San Francisco, CA",
+      "currentTitle": "UX Designer",
+      "currentCompany": "Pinterest",
+      "yearsOfExperience": 5,
+      "skills": [
+        "Figma",
+        "Sketch",
+        "User Research",
+        "Prototyping",
+        "Visual Design",
+        "Illustration",
+        "Animation"
+      ],
+      "experience": [
+        {
+          "company": "Pinterest",
+          "title": "UX Designer",
+          "startDate": "2022-03-01",
+          "current": true,
+          "description": "Creator tools team. Redesigned the Pin creation flow increasing completion rate by 15%. Built design component library for creator dashboard.",
+          "location": "San Francisco, CA"
+        },
+        {
+          "company": "InVision",
+          "title": "Junior UX Designer",
+          "startDate": "2020-06-01",
+          "endDate": "2022-02-28",
+          "current": false,
+          "description": "Design collaboration features. Created onboarding experience for DSM (Design System Manager). Conducted usability studies for prototype commenting.",
+          "location": "Remote"
+        }
+      ],
+      "education": [
+        {
+          "institution": "Parsons School of Design",
+          "degree": "BFA",
+          "field": "Communication Design",
+          "graduationYear": 2020
+        }
+      ],
+      "source": "careers_page",
+      "appliedAt": "2026-01-21T15:00:00Z",
+      "notes": [
+        {
+          "id": "note-019",
+          "authorId": "tm-003",
+          "content": "Beautiful visual work but this role needs deep systems thinking — designing for voice-first AI interactions requires understanding complex state machines and conversation flows. Isabel's portfolio was mostly surface-level visual design without the interaction depth we need.",
+          "createdAt": "2026-02-04T16:00:00Z",
+          "visibility": "team"
+        }
+      ],
+      "activities": [
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-21T15:00:00Z",
+          "description": "Applied via careers page"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-23T09:00:00Z",
+          "description": "Moved to Screening",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-27T09:00:00Z",
+          "description": "Moved to Phone Screen",
+          "actorId": "tm-001"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-01-31T09:00:00Z",
+          "description": "Moved to Technical (portfolio review)",
+          "actorId": "tm-003"
+        },
+        {
+          "type": "stage_change",
+          "timestamp": "2026-02-04T16:00:00Z",
+          "description": "Rejected after portfolio review — lacked systems thinking depth",
+          "actorId": "tm-003"
+        }
+      ],
+      "tags": [
+        "rejected",
+        "visual-focused",
+        "needs-more-systems-thinking"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-020"
+    }
+  ],
+  "pipelineEntries": [
+    {
+      "id": "pe-001",
+      "candidateId": "cand-001",
+      "jobId": "job-001",
+      "currentStage": "sourced",
+      "status": "active",
+      "matchScore": 82,
+      "stageHistory": [
+        {
+          "from": "sourced",
+          "to": "sourced",
+          "timestamp": "2026-01-20T14:30:00Z",
+          "actorId": "tm-001",
+          "notes": "Sourced from LinkedIn — strong Stripe frontend background"
+        }
+      ],
+      "appliedAt": "2026-01-20T14:30:00Z",
+      "lastActivityAt": "2026-02-04T08:28:38.522Z"
+    },
+    {
+      "id": "pe-002",
+      "candidateId": "cand-002",
+      "jobId": "job-002",
+      "currentStage": "sourced",
+      "status": "active",
+      "matchScore": 90,
+      "stageHistory": [
+        {
+          "from": "sourced",
+          "to": "sourced",
+          "timestamp": "2026-01-18T09:15:00Z",
+          "actorId": "tm-001",
+          "notes": "Sourced from LinkedIn — Google Cloud Spanner tech lead"
+        }
+      ],
+      "appliedAt": "2026-01-18T09:15:00Z",
+      "lastActivityAt": "2026-02-04T08:28:38.526Z"
+    },
+    {
+      "id": "pe-003",
+      "candidateId": "cand-003",
+      "jobId": "job-001",
+      "currentStage": "applied",
+      "status": "active",
+      "matchScore": 85,
+      "stageHistory": [
+        {
+          "from": "applied",
+          "to": "applied",
+          "timestamp": "2026-01-22T10:45:00Z",
+          "actorId": "tm-001",
+          "notes": "Applied via careers page — Figma WebGL experience"
+        }
+      ],
+      "appliedAt": "2026-01-22T10:45:00Z",
+      "lastActivityAt": "2026-01-22T10:45:00Z"
+    },
+    {
+      "id": "pe-004",
+      "candidateId": "cand-004",
+      "jobId": "job-003",
+      "currentStage": "applied",
+      "status": "active",
+      "matchScore": 88,
+      "stageHistory": [
+        {
+          "from": "applied",
+          "to": "applied",
+          "timestamp": "2026-01-23T16:00:00Z",
+          "actorId": "tm-001",
+          "notes": "Referral — Notion AI product experience"
+        }
+      ],
+      "appliedAt": "2026-01-23T16:00:00Z",
+      "lastActivityAt": "2026-01-23T17:30:00Z"
+    },
+    {
+      "id": "pe-005",
+      "candidateId": "cand-005",
+      "jobId": "job-004",
+      "currentStage": "applied",
+      "status": "active",
+      "matchScore": 78,
+      "stageHistory": [
+        {
+          "from": "applied",
+          "to": "applied",
+          "timestamp": "2026-01-24T11:20:00Z",
+          "actorId": "tm-001",
+          "notes": "Applied via careers page — Spotify motion design"
+        }
+      ],
+      "appliedAt": "2026-01-24T11:20:00Z",
+      "lastActivityAt": "2026-01-24T11:20:00Z"
+    },
+    {
+      "id": "pe-006",
+      "candidateId": "cand-006",
+      "jobId": "job-002",
+      "currentStage": "screening",
+      "status": "active",
+      "matchScore": 75,
+      "stageHistory": [
+        {
+          "from": "applied",
+          "to": "applied",
+          "timestamp": "2026-01-19T08:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "applied",
+          "to": "screening",
+          "timestamp": "2026-01-21T10:00:00Z",
+          "actorId": "tm-001",
+          "notes": "Java-heavy, assessing language flexibility"
+        }
+      ],
+      "appliedAt": "2026-01-19T08:00:00Z",
+      "lastActivityAt": "2026-01-21T10:00:00Z"
+    },
+    {
+      "id": "pe-007",
+      "candidateId": "cand-007",
+      "jobId": "job-005",
+      "currentStage": "screening",
+      "status": "active",
+      "matchScore": 86,
+      "stageHistory": [
+        {
+          "from": "applied",
+          "to": "applied",
+          "timestamp": "2026-01-21T13:45:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "applied",
+          "to": "screening",
+          "timestamp": "2026-01-22T09:00:00Z",
+          "actorId": "tm-001",
+          "notes": "Strong Spark/streaming experience"
+        }
+      ],
+      "appliedAt": "2026-01-21T13:45:00Z",
+      "lastActivityAt": "2026-01-22T09:00:00Z"
+    },
+    {
+      "id": "pe-008",
+      "candidateId": "cand-008",
+      "jobId": "job-001",
+      "currentStage": "phone_screen",
+      "status": "active",
+      "matchScore": 80,
+      "stageHistory": [
+        {
+          "from": "sourced",
+          "to": "sourced",
+          "timestamp": "2026-01-17T11:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "sourced",
+          "to": "applied",
+          "timestamp": "2026-01-20T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "applied",
+          "to": "screening",
+          "timestamp": "2026-01-22T14:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "screening",
+          "to": "phone_screen",
+          "timestamp": "2026-01-27T09:00:00Z",
+          "actorId": "tm-001",
+          "notes": "Phone screen with Sarah — strong communicator"
+        }
+      ],
+      "appliedAt": "2026-01-17T11:00:00Z",
+      "lastActivityAt": "2026-01-28T15:00:00Z"
+    },
+    {
+      "id": "pe-009",
+      "candidateId": "cand-009",
+      "jobId": "job-002",
+      "currentStage": "phone_screen",
+      "status": "active",
+      "matchScore": 83,
+      "stageHistory": [
+        {
+          "from": "sourced",
+          "to": "sourced",
+          "timestamp": "2026-01-16T14:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "sourced",
+          "to": "applied",
+          "timestamp": "2026-01-19T10:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "applied",
+          "to": "screening",
+          "timestamp": "2026-01-23T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "screening",
+          "to": "phone_screen",
+          "timestamp": "2026-01-28T09:00:00Z",
+          "actorId": "tm-001",
+          "notes": "Netflix backend pedigree, Java-heavy but flexible"
+        }
+      ],
+      "appliedAt": "2026-01-16T14:00:00Z",
+      "lastActivityAt": "2026-01-28T09:00:00Z"
+    },
+    {
+      "id": "pe-010",
+      "candidateId": "cand-010",
+      "jobId": "job-003",
+      "currentStage": "phone_screen",
+      "status": "active",
+      "matchScore": 91,
+      "stageHistory": [
+        {
+          "from": "applied",
+          "to": "applied",
+          "timestamp": "2026-01-22T09:30:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "applied",
+          "to": "screening",
+          "timestamp": "2026-01-24T10:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "screening",
+          "to": "phone_screen",
+          "timestamp": "2026-01-29T09:00:00Z",
+          "actorId": "tm-001",
+          "notes": "Excellent AI product background, Salesforce Einstein"
+        }
+      ],
+      "appliedAt": "2026-01-22T09:30:00Z",
+      "lastActivityAt": "2026-02-01T14:00:00Z"
+    },
+    {
+      "id": "pe-011",
+      "candidateId": "cand-011",
+      "jobId": "job-001",
+      "currentStage": "technical",
+      "status": "active",
+      "matchScore": 93,
+      "stageHistory": [
+        {
+          "from": "sourced",
+          "to": "sourced",
+          "timestamp": "2026-01-15T10:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "sourced",
+          "to": "applied",
+          "timestamp": "2026-01-17T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "applied",
+          "to": "screening",
+          "timestamp": "2026-01-20T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "screening",
+          "to": "phone_screen",
+          "timestamp": "2026-01-23T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "phone_screen",
+          "to": "technical",
+          "timestamp": "2026-02-01T14:00:00Z",
+          "actorId": "tm-001",
+          "notes": "HackerRank 95/100 — exceptional"
+        }
+      ],
+      "appliedAt": "2026-01-15T10:00:00Z",
+      "lastActivityAt": "2026-02-01T14:00:00Z"
+    },
+    {
+      "id": "pe-012",
+      "candidateId": "cand-012",
+      "jobId": "job-002",
+      "currentStage": "technical",
+      "status": "active",
+      "matchScore": 95,
+      "stageHistory": [
+        {
+          "from": "sourced",
+          "to": "sourced",
+          "timestamp": "2026-01-15T16:30:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "sourced",
+          "to": "applied",
+          "timestamp": "2026-01-18T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "applied",
+          "to": "screening",
+          "timestamp": "2026-01-21T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "screening",
+          "to": "phone_screen",
+          "timestamp": "2026-01-24T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "phone_screen",
+          "to": "technical",
+          "timestamp": "2026-02-02T14:00:00Z",
+          "actorId": "tm-001",
+          "notes": "HackerRank 92/100 — staff-level candidate, move fast"
+        }
+      ],
+      "appliedAt": "2026-01-15T16:30:00Z",
+      "lastActivityAt": "2026-02-02T14:00:00Z"
+    },
+    {
+      "id": "pe-013",
+      "candidateId": "cand-013",
+      "jobId": "job-005",
+      "currentStage": "technical",
+      "status": "active",
+      "matchScore": 87,
+      "stageHistory": [
+        {
+          "from": "applied",
+          "to": "applied",
+          "timestamp": "2026-01-20T08:30:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "applied",
+          "to": "screening",
+          "timestamp": "2026-01-22T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "screening",
+          "to": "phone_screen",
+          "timestamp": "2026-01-25T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "phone_screen",
+          "to": "technical",
+          "timestamp": "2026-02-02T09:00:00Z",
+          "actorId": "tm-001",
+          "notes": "HackerRank 88/100 — solid data engineering"
+        }
+      ],
+      "appliedAt": "2026-01-20T08:30:00Z",
+      "lastActivityAt": "2026-02-02T09:00:00Z"
+    },
+    {
+      "id": "pe-014",
+      "candidateId": "cand-014",
+      "jobId": "job-004",
+      "currentStage": "onsite",
+      "status": "active",
+      "matchScore": 92,
+      "stageHistory": [
+        {
+          "from": "sourced",
+          "to": "sourced",
+          "timestamp": "2026-01-18T15:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "sourced",
+          "to": "applied",
+          "timestamp": "2026-01-20T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "applied",
+          "to": "screening",
+          "timestamp": "2026-01-23T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "screening",
+          "to": "phone_screen",
+          "timestamp": "2026-01-27T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "phone_screen",
+          "to": "technical",
+          "timestamp": "2026-01-31T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "technical",
+          "to": "onsite",
+          "timestamp": "2026-02-03T09:00:00Z",
+          "actorId": "tm-003",
+          "notes": "Voice UI + design systems expert — fast-track to onsite"
+        }
+      ],
+      "appliedAt": "2026-01-18T15:00:00Z",
+      "lastActivityAt": "2026-02-03T10:00:00Z"
+    },
+    {
+      "id": "pe-015",
+      "candidateId": "cand-015",
+      "jobId": "job-005",
+      "currentStage": "offer",
+      "status": "active",
+      "matchScore": 89,
+      "stageHistory": [
+        {
+          "from": "applied",
+          "to": "applied",
+          "timestamp": "2026-01-16T10:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "applied",
+          "to": "screening",
+          "timestamp": "2026-01-18T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "screening",
+          "to": "phone_screen",
+          "timestamp": "2026-01-21T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "phone_screen",
+          "to": "technical",
+          "timestamp": "2026-01-25T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "technical",
+          "to": "onsite",
+          "timestamp": "2026-01-30T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "onsite",
+          "to": "offer",
+          "timestamp": "2026-02-10T09:00:00Z",
+          "actorId": "tm-002",
+          "notes": "All interviewers gave strong yes. Extending offer."
+        }
+      ],
+      "appliedAt": "2026-01-16T10:00:00Z",
+      "lastActivityAt": "2026-02-10T09:00:00Z"
+    },
+    {
+      "id": "pe-016",
+      "candidateId": "cand-016",
+      "jobId": "job-001",
+      "currentStage": "hired",
+      "status": "completed",
+      "matchScore": 94,
+      "stageHistory": [
+        {
+          "from": "applied",
+          "to": "applied",
+          "timestamp": "2026-01-10T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "applied",
+          "to": "screening",
+          "timestamp": "2026-01-12T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "screening",
+          "to": "phone_screen",
+          "timestamp": "2026-01-15T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "phone_screen",
+          "to": "technical",
+          "timestamp": "2026-01-20T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "technical",
+          "to": "onsite",
+          "timestamp": "2026-01-27T09:00:00Z",
+          "actorId": "tm-002"
+        },
+        {
+          "from": "onsite",
+          "to": "offer",
+          "timestamp": "2026-02-05T14:00:00Z",
+          "actorId": "tm-002"
+        },
+        {
+          "from": "offer",
+          "to": "hired",
+          "timestamp": "2026-02-12T16:00:00Z",
+          "actorId": "tm-001",
+          "notes": "Offer signed — starting March 1"
+        }
+      ],
+      "appliedAt": "2026-01-10T09:00:00Z",
+      "lastActivityAt": "2026-02-12T16:00:00Z"
+    },
+    {
+      "id": "pe-017",
+      "candidateId": "cand-017",
+      "jobId": "job-002",
+      "currentStage": "hired",
+      "status": "completed",
+      "matchScore": 95,
+      "stageHistory": [
+        {
+          "from": "applied",
+          "to": "applied",
+          "timestamp": "2026-01-08T14:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "applied",
+          "to": "screening",
+          "timestamp": "2026-01-10T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "screening",
+          "to": "phone_screen",
+          "timestamp": "2026-01-13T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "phone_screen",
+          "to": "technical",
+          "timestamp": "2026-01-17T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "technical",
+          "to": "onsite",
+          "timestamp": "2026-01-24T09:00:00Z",
+          "actorId": "tm-002"
+        },
+        {
+          "from": "onsite",
+          "to": "offer",
+          "timestamp": "2026-02-03T09:00:00Z",
+          "actorId": "tm-002"
+        },
+        {
+          "from": "offer",
+          "to": "hired",
+          "timestamp": "2026-02-08T11:00:00Z",
+          "actorId": "tm-001",
+          "notes": "Offer accepted — starting March 15"
+        }
+      ],
+      "appliedAt": "2026-01-08T14:00:00Z",
+      "lastActivityAt": "2026-02-08T11:00:00Z"
+    },
+    {
+      "id": "pe-018",
+      "candidateId": "cand-018",
+      "jobId": "job-003",
+      "currentStage": "rejected",
+      "status": "rejected",
+      "matchScore": 62,
+      "stageHistory": [
+        {
+          "from": "applied",
+          "to": "applied",
+          "timestamp": "2026-01-25T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "applied",
+          "to": "screening",
+          "timestamp": "2026-01-27T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "screening",
+          "to": "phone_screen",
+          "timestamp": "2026-01-30T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "phone_screen",
+          "to": "rejected",
+          "timestamp": "2026-02-05T15:00:00Z",
+          "actorId": "tm-003",
+          "notes": "Insufficient AI/ML product experience for this role"
+        }
+      ],
+      "rejectionReason": "Insufficient AI/ML product experience. Role requires deep understanding of LLM capabilities and limitations which candidate could not demonstrate.",
+      "appliedAt": "2026-01-25T09:00:00Z",
+      "lastActivityAt": "2026-02-05T15:00:00Z"
+    },
+    {
+      "id": "pe-019",
+      "candidateId": "cand-019",
+      "jobId": "job-001",
+      "currentStage": "rejected",
+      "status": "rejected",
+      "matchScore": 68,
+      "stageHistory": [
+        {
+          "from": "applied",
+          "to": "applied",
+          "timestamp": "2026-01-19T14:30:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "applied",
+          "to": "screening",
+          "timestamp": "2026-01-21T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "screening",
+          "to": "phone_screen",
+          "timestamp": "2026-01-24T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "phone_screen",
+          "to": "technical",
+          "timestamp": "2026-01-28T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "technical",
+          "to": "onsite",
+          "timestamp": "2026-02-03T09:00:00Z",
+          "actorId": "tm-002"
+        },
+        {
+          "from": "onsite",
+          "to": "rejected",
+          "timestamp": "2026-02-06T14:00:00Z",
+          "actorId": "tm-002",
+          "notes": "Communication concerns in behavioral round"
+        }
+      ],
+      "rejectionReason": "Communication concerns during behavioral interview. Struggled to articulate past decisions and trade-offs. Team expressed concerns about collaboration fit for a senior role.",
+      "appliedAt": "2026-01-19T14:30:00Z",
+      "lastActivityAt": "2026-02-06T14:00:00Z"
+    },
+    {
+      "id": "pe-020",
+      "candidateId": "cand-020",
+      "jobId": "job-004",
+      "currentStage": "rejected",
+      "status": "rejected",
+      "matchScore": 65,
+      "stageHistory": [
+        {
+          "from": "applied",
+          "to": "applied",
+          "timestamp": "2026-01-21T15:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "applied",
+          "to": "screening",
+          "timestamp": "2026-01-23T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "screening",
+          "to": "phone_screen",
+          "timestamp": "2026-01-27T09:00:00Z",
+          "actorId": "tm-001"
+        },
+        {
+          "from": "phone_screen",
+          "to": "technical",
+          "timestamp": "2026-01-31T09:00:00Z",
+          "actorId": "tm-003"
+        },
+        {
+          "from": "technical",
+          "to": "rejected",
+          "timestamp": "2026-02-04T16:00:00Z",
+          "actorId": "tm-003",
+          "notes": "Portfolio lacked systems thinking depth required for voice-first AI interactions"
+        }
+      ],
+      "rejectionReason": "Lacked systems thinking depth. Portfolio focused on surface-level visual design without the interaction design depth needed for voice-first AI interfaces.",
+      "appliedAt": "2026-01-21T15:00:00Z",
+      "lastActivityAt": "2026-02-04T16:00:00Z"
+    }
+  ]
+}

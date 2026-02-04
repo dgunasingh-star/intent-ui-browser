@@ -1,0 +1,56 @@
+{
+  "offers": [
+    {
+      "id": "as-001",
+      "candidateId": "cand-015",
+      "jobId": "job-005",
+      "status": "sent",
+      "compensation": {
+        "baseSalary": 180000,
+        "currency": "USD",
+        "equityPercent": 0.08,
+        "signingBonus": 20000,
+        "annualBonus": "10-15%",
+        "benefits": [
+          "Health/dental/vision (100% employee, 80% dependents)",
+          "401k with 4% match",
+          "Unlimited PTO",
+          "$5,000 annual learning budget",
+          "Home office stipend",
+          "Commuter benefits"
+        ]
+      },
+      "startDate": "2026-03-15T00:00:00Z",
+      "expiresAt": "2026-02-23T23:59:59Z",
+      "sentAt": "2026-02-13T10:00:00Z",
+      "signedAt": null,
+      "documentUrl": "https://adobesign.internal/offers/as-001"
+    },
+    {
+      "id": "as-002",
+      "candidateId": "cand-016",
+      "jobId": "job-001",
+      "status": "signed",
+      "compensation": {
+        "baseSalary": 175000,
+        "currency": "USD",
+        "equityPercent": 0.05,
+        "signingBonus": 15000,
+        "annualBonus": "10-15%",
+        "benefits": [
+          "Health/dental/vision (100% employee, 80% dependents)",
+          "401k with 4% match",
+          "Unlimited PTO",
+          "$5,000 annual learning budget",
+          "Home office stipend",
+          "Commuter benefits"
+        ]
+      },
+      "startDate": "2026-03-01T00:00:00Z",
+      "expiresAt": "2026-02-20T23:59:59Z",
+      "sentAt": "2026-02-06T10:00:00Z",
+      "signedAt": "2026-02-12T15:32:00Z",
+      "documentUrl": "https://adobesign.internal/offers/as-002"
+    }
+  ]
+}

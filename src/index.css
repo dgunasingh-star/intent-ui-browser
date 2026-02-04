@@ -1,0 +1,780 @@
+/**
+ * Mind Weave - Liquid UI Theme
+ *
+ * Design language: Apple visionOS + iOS 18 + macOS Sequoia
+ * Blue textured background, frosted glass surfaces, soft animations
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Exan-like futuristic font - using Orbitron as a similar alternative */
+@font-face {
+  font-family: 'Exan';
+  src: local('Orbitron');
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* ============================================
+   Liquid UI CSS Variables
+   ============================================ */
+
+:root {
+  /* Background - Deep mesh gradient */
+  --bg-primary: #0A0A0F;
+  --bg-mesh-1: rgba(88, 28, 135, 0.15);
+  --bg-mesh-2: rgba(15, 23, 42, 0.8);
+  --bg-mesh-3: rgba(6, 78, 59, 0.1);
+
+  /* Glass surfaces - enhanced for matte background */
+  --glass-bg: rgba(255, 255, 255, 0.08);
+  --glass-bg-elevated: rgba(255, 255, 255, 0.12);
+  --glass-bg-input: rgba(255, 255, 255, 0.1);
+  --glass-bg-hover: rgba(255, 255, 255, 0.15);
+  --glass-bg-active: rgba(255, 255, 255, 0.18);
+  --glass-blur: blur(24px) saturate(180%);
+  --glass-blur-heavy: blur(40px) saturate(200%);
+  --glass-blur-light: blur(16px) saturate(150%);
+
+  /* Floating shadows */
+  --shadow-float: 0 8px 32px rgba(0, 0, 0, 0.4), 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-float-lg: 0 12px 48px rgba(0, 0, 0, 0.5), 0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-float-input: 0 8px 40px rgba(0, 0, 0, 0.5), 0 4px 12px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+
+  /* Borders - soft, barely visible */
+  --border-default: rgba(255, 255, 255, 0.08);
+  --border-hover: rgba(255, 255, 255, 0.15);
+  --border-focus: rgba(255, 255, 255, 0.25);
+  --border-subtle: rgba(255, 255, 255, 0.04);
+
+  /* Text */
+  --text-primary: rgba(255, 255, 255, 0.95);
+  --text-secondary: rgba(255, 255, 255, 0.55);
+  --text-tertiary: rgba(255, 255, 255, 0.35);
+  --text-accent: #7EB5FF;
+
+  /* Accent colors - blue primary, orange secondary */
+  --accent-blue: #5AA3FF;
+  --accent-blue-glow: rgba(90, 163, 255, 0.35);
+  --accent-orange: #FF8C42;
+  --accent-orange-glow: rgba(255, 140, 66, 0.35);
+  --accent-green: #34D399;
+  --accent-green-glow: rgba(52, 211, 153, 0.3);
+  --accent-purple: #A78BFA;
+  --accent-purple-glow: rgba(167, 139, 250, 0.3);
+  --accent-red: #F87171;
+  --accent-red-glow: rgba(248, 113, 113, 0.3);
+
+  /* Secondary accent (orange) */
+  --accent-secondary: var(--accent-orange);
+  --accent-secondary-glow: var(--accent-orange-glow);
+
+  /* Status badges */
+  --status-applied-bg: rgba(96, 165, 250, 0.15);
+  --status-applied-text: #93C5FD;
+  --status-screening-bg: rgba(251, 191, 36, 0.15);
+  --status-screening-text: #FCD34D;
+  --status-interview-bg: rgba(167, 139, 250, 0.15);
+  --status-interview-text: #C4B5FD;
+  --status-offer-bg: rgba(52, 211, 153, 0.15);
+  --status-offer-text: #6EE7B7;
+  --status-hired-bg: rgba(52, 211, 153, 0.2);
+  --status-hired-text: #34D399;
+  --status-rejected-bg: rgba(248, 113, 113, 0.15);
+  --status-rejected-text: #FCA5A5;
+
+  /* Border radius */
+  --radius-panel: 16px;
+  --radius-card: 12px;
+  --radius-button: 10px;
+  --radius-badge: 8px;
+  --radius-pill: 9999px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-ambient: 0 0 80px rgba(88, 28, 135, 0.08);
+  --shadow-elevation: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --shadow-glow: 0 0 20px var(--accent-blue-glow);
+  --shadow-glow-lg: 0 0 40px var(--accent-blue-glow);
+  --shadow-inner-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  /* Timing */
+  --ease-smooth: cubic-bezier(0.2, 0, 0, 1);
+  --ease-bounce: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+  --duration-instant: 100ms;
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+
+  /* Typography */
+  --font-family: 'Orbitron', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Inter', sans-serif;
+  --font-family-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-family-mono: 'SF Mono', 'JetBrains Mono', monospace;
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --letter-spacing-tight: -0.02em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.02em;
+
+  /* Legacy variable mappings for existing components */
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: rgba(255, 255, 255, 0.03);
+  --color-bg-tertiary: rgba(255, 255, 255, 0.05);
+  --color-surface-glass: var(--glass-bg);
+  --color-surface-border: var(--border-default);
+  --color-surface-solid: rgba(255, 255, 255, 0.08);
+  --color-surface-hover: var(--glass-bg-hover);
+  --color-surface-active: var(--glass-bg-active);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-tertiary);
+  --color-text-inverse: var(--bg-primary);
+  --color-accent: var(--accent-blue);
+  --color-accent-hover: #6BB3FF;
+  --color-accent-glow: var(--accent-blue-glow);
+  --color-accent-secondary: var(--accent-purple);
+  --color-success: var(--accent-green);
+  --color-success-glow: var(--accent-green-glow);
+  --color-warning: var(--accent-orange);
+  --color-warning-glow: var(--accent-orange-glow);
+  --color-danger: var(--accent-red);
+  --color-danger-glow: var(--accent-red-glow);
+  --color-info: var(--accent-blue);
+  --color-status-applied: var(--status-applied-text);
+  --color-status-screening: var(--status-screening-text);
+  --color-status-interview: var(--status-interview-text);
+  --color-status-offer: var(--status-offer-text);
+  --color-status-hired: var(--status-hired-text);
+  --color-status-rejected: var(--status-rejected-text);
+  --effect-blur: var(--glass-blur);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.3);
+  --shadow-lg: var(--shadow-elevation);
+  --transition-fast: all var(--duration-fast) var(--ease-smooth);
+  --transition-normal: all var(--duration-normal) var(--ease-smooth);
+  --transition-slow: all var(--duration-slow) var(--ease-smooth);
+}
+
+/* ============================================
+   Base Styles
+   ============================================ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.5;
+  letter-spacing: var(--letter-spacing-normal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ============================================
+   Blue Textured Background
+   ============================================ */
+
+.bg-mesh-gradient {
+  background: url('/images/background.png') center center / cover no-repeat fixed;
+  position: relative;
+}
+
+.bg-mesh-gradient::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 30, 60, 0.3) 0%,
+    transparent 50%,
+    rgba(0, 20, 50, 0.2) 100%
+  );
+  pointer-events: none;
+}
+
+/* ============================================
+   Glass Surfaces
+   ============================================ */
+
+.glass-panel {
+  background: var(--glass-bg-elevated);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-float), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-elevated {
+  background: var(--glass-bg-elevated);
+  backdrop-filter: var(--glass-blur-heavy);
+  -webkit-backdrop-filter: var(--glass-blur-heavy);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-float-lg), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.glass-panel-sm {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur-light);
+  -webkit-backdrop-filter: var(--glass-blur-light);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-float), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.glass-panel-xl {
+  background: var(--glass-bg-elevated);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-float-lg), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.glass-input {
+  background: var(--glass-bg-input);
+  backdrop-filter: var(--glass-blur-light);
+  -webkit-backdrop-filter: var(--glass-blur-light);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-button);
+  transition: var(--transition-normal);
+}
+
+.glass-input:hover {
+  border-color: var(--border-hover);
+}
+
+.glass-input:focus {
+  border-color: var(--border-focus);
+  box-shadow: 0 0 0 3px var(--accent-blue-glow);
+}
+
+/* Floating glass panels */
+.glass-floating {
+  background: var(--glass-bg-elevated);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-panel);
+  box-shadow: var(--shadow-float), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.glass-floating-lg {
+  background: var(--glass-bg-elevated);
+  backdrop-filter: var(--glass-blur-heavy);
+  -webkit-backdrop-filter: var(--glass-blur-heavy);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-float-lg), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Shiny floating input */
+.input-floating {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(255, 255, 255, 0.06) 100%
+  );
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-float-input);
+  transition: var(--transition-normal);
+}
+
+.input-floating:hover {
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: var(--shadow-float-lg), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.input-floating:focus-within {
+  border-color: var(--accent-blue);
+  box-shadow: var(--shadow-float-lg), 0 0 0 3px var(--accent-blue-glow), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+/* ============================================
+   Animations
+   ============================================ */
+
+@keyframes materialize {
+  from {
+    opacity: 0;
+    transform: scale(0.97) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 10px var(--accent-blue-glow);
+  }
+  50% {
+    box-shadow: 0 0 25px var(--accent-blue-glow);
+  }
+}
+
+@keyframes progressFill {
+  from { width: 0; }
+  to { width: var(--progress-width, 100%); }
+}
+
+@keyframes statusPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.8;
+  }
+}
+
+/* Animation utilities */
+.animate-materialize {
+  animation: materialize var(--duration-normal) var(--ease-smooth) forwards;
+}
+
+.animate-fade-in {
+  animation: fadeIn var(--duration-normal) var(--ease-smooth) forwards;
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp var(--duration-normal) var(--ease-smooth) forwards;
+}
+
+.animate-slide-up {
+  animation: slideUp var(--duration-normal) var(--ease-smooth) forwards;
+}
+
+.animate-slide-down {
+  animation: slideDown var(--duration-normal) var(--ease-smooth) forwards;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft var(--duration-normal) var(--ease-smooth) forwards;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight var(--duration-normal) var(--ease-smooth) forwards;
+}
+
+.animate-scale-in {
+  animation: scaleIn var(--duration-normal) var(--ease-smooth) forwards;
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    var(--glass-bg) 25%,
+    var(--glass-bg-hover) 50%,
+    var(--glass-bg) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+.animate-pulse {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+.animate-glow-pulse {
+  animation: glowPulse 2s ease-in-out infinite;
+}
+
+.animate-status-pulse {
+  animation: statusPulse 2s ease-in-out infinite;
+}
+
+/* ============================================
+   Stagger Children Animation
+   ============================================ */
+
+.stagger-children > * {
+  opacity: 0;
+  animation: materialize var(--duration-normal) var(--ease-smooth) forwards;
+}
+
+.stagger-children > *:nth-child(1) { animation-delay: 0.04s; }
+.stagger-children > *:nth-child(2) { animation-delay: 0.08s; }
+.stagger-children > *:nth-child(3) { animation-delay: 0.12s; }
+.stagger-children > *:nth-child(4) { animation-delay: 0.16s; }
+.stagger-children > *:nth-child(5) { animation-delay: 0.20s; }
+.stagger-children > *:nth-child(6) { animation-delay: 0.24s; }
+.stagger-children > *:nth-child(7) { animation-delay: 0.28s; }
+.stagger-children > *:nth-child(8) { animation-delay: 0.32s; }
+.stagger-children > *:nth-child(9) { animation-delay: 0.36s; }
+.stagger-children > *:nth-child(10) { animation-delay: 0.40s; }
+.stagger-children > *:nth-child(11) { animation-delay: 0.44s; }
+.stagger-children > *:nth-child(12) { animation-delay: 0.48s; }
+
+.stagger-children-fast > * {
+  opacity: 0;
+  animation: materialize 0.25s var(--ease-smooth) forwards;
+}
+
+.stagger-children-fast > *:nth-child(1) { animation-delay: 0.02s; }
+.stagger-children-fast > *:nth-child(2) { animation-delay: 0.04s; }
+.stagger-children-fast > *:nth-child(3) { animation-delay: 0.06s; }
+.stagger-children-fast > *:nth-child(4) { animation-delay: 0.08s; }
+.stagger-children-fast > *:nth-child(5) { animation-delay: 0.10s; }
+.stagger-children-fast > *:nth-child(6) { animation-delay: 0.12s; }
+.stagger-children-fast > *:nth-child(7) { animation-delay: 0.14s; }
+.stagger-children-fast > *:nth-child(8) { animation-delay: 0.16s; }
+.stagger-children-fast > *:nth-child(9) { animation-delay: 0.18s; }
+.stagger-children-fast > *:nth-child(10) { animation-delay: 0.20s; }
+
+/* ============================================
+   Interactive States
+   ============================================ */
+
+.hover-lift {
+  transition: var(--transition-normal);
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px) scale(1.01);
+  border-color: var(--border-hover);
+}
+
+.hover-glow {
+  transition: var(--transition-normal);
+}
+
+.hover-glow:hover {
+  box-shadow: var(--shadow-glow);
+}
+
+.hover-scale {
+  transition: var(--transition-fast);
+}
+
+.hover-scale:hover {
+  transform: scale(1.02);
+}
+
+.hover-scale:active {
+  transform: scale(0.98);
+}
+
+/* Focus ring */
+.focus-ring:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--accent-blue-glow);
+}
+
+/* ============================================
+   Status Badges
+   ============================================ */
+
+.badge-applied {
+  background: var(--status-applied-bg);
+  color: var(--status-applied-text);
+}
+
+.badge-screening {
+  background: var(--status-screening-bg);
+  color: var(--status-screening-text);
+}
+
+.badge-interview {
+  background: var(--status-interview-bg);
+  color: var(--status-interview-text);
+}
+
+.badge-offer {
+  background: var(--status-offer-bg);
+  color: var(--status-offer-text);
+}
+
+.badge-hired {
+  background: var(--status-hired-bg);
+  color: var(--status-hired-text);
+}
+
+.badge-rejected {
+  background: var(--status-rejected-bg);
+  color: var(--status-rejected-text);
+}
+
+/* ============================================
+   Scrollbar
+   ============================================ */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-default);
+  border-radius: var(--radius-pill);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-hover);
+}
+
+/* Hide scrollbar but keep functionality */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* ============================================
+   Selection
+   ============================================ */
+
+::selection {
+  background-color: var(--accent-blue-glow);
+  color: var(--text-primary);
+}
+
+/* ============================================
+   Focus Styles
+   ============================================ */
+
+:focus {
+  outline: none;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--accent-blue-glow);
+}
+
+/* ============================================
+   Electron Window Controls
+   ============================================ */
+
+.drag-region {
+  -webkit-app-region: drag;
+}
+
+.no-drag {
+  -webkit-app-region: no-drag;
+}
+
+/* ============================================
+   Typography Utilities
+   ============================================ */
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--accent-blue) 0%, var(--accent-purple) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-accent {
+  color: var(--text-accent);
+}
+
+.text-purple {
+  color: var(--accent-purple);
+}
+
+/* ============================================
+   Layout Utilities
+   ============================================ */
+
+.panel-context {
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.panel-context-collapsed {
+  width: 0;
+  overflow: hidden;
+}
+
+/* ============================================
+   Progress Bar
+   ============================================ */
+
+.progress-bar {
+  height: 4px;
+  background: var(--glass-bg);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: var(--accent-green);
+  border-radius: var(--radius-pill);
+  animation: progressFill 600ms ease-out forwards;
+}
+
+/* ============================================
+   Transitions
+   ============================================ */
+
+.transition-fast {
+  transition: var(--transition-fast);
+}
+
+.transition-normal {
+  transition: var(--transition-normal);
+}
+
+.transition-slow {
+  transition: var(--transition-slow);
+}
+
+/* ============================================
+   Card Styles (Glassy Floating)
+   ============================================ */
+
+.card {
+  background: var(--glass-bg-elevated);
+  backdrop-filter: var(--glass-blur);
+  -webkit-backdrop-filter: var(--glass-blur);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-float), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  transition: var(--transition-normal);
+}
+
+.card:hover {
+  background: var(--glass-bg-hover);
+  border-color: rgba(255, 255, 255, 0.18);
+  transform: translateY(-4px) scale(1.01);
+  box-shadow: var(--shadow-float-lg), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.card-selected {
+  border-color: var(--accent-orange);
+  box-shadow: 0 0 0 1px var(--accent-orange), var(--shadow-float-lg), 0 0 30px var(--accent-orange-glow);
+}

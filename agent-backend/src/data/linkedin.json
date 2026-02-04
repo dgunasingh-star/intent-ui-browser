@@ -1,0 +1,1072 @@
+{
+  "profiles": [
+    {
+      "id": "li-001",
+      "firstName": "Alex",
+      "lastName": "Rivera",
+      "headline": "Frontend Engineer at Stripe | React, TypeScript, Next.js",
+      "location": "San Francisco, CA",
+      "profileUrl": "https://linkedin.com/in/alex-rivera-9a3f2b",
+      "connections": 523,
+      "candidateId": "cand-001",
+      "experience": [
+        {
+          "company": "Stripe",
+          "title": "Frontend Engineer",
+          "startDate": "2022-03",
+          "endDate": null,
+          "current": true,
+          "description": "Building and maintaining Stripe Dashboard's payment analytics interfaces. Led migration of legacy Backbone.js views to React with TypeScript, improving developer velocity by 40%. Architected real-time data visualization layer using GraphQL subscriptions and D3.js."
+        },
+        {
+          "company": "Airbnb",
+          "title": "Software Engineer, Web Platform",
+          "startDate": "2020-06",
+          "endDate": "2022-02",
+          "current": false,
+          "description": "Worked on Airbnb's design system (DLS) and core booking flow. Implemented server-side rendering optimizations that reduced initial page load by 35%. Built accessible, responsive components used across 50+ product surfaces."
+        },
+        {
+          "company": "Dropbox",
+          "title": "Junior Frontend Engineer",
+          "startDate": "2018-08",
+          "endDate": "2020-05",
+          "current": false,
+          "description": "Contributed to the Paper document editor and file preview system. Implemented rich text editing features using ProseMirror and collaborated with the design team on interaction patterns for collaborative editing."
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of California, Berkeley",
+          "degree": "B.S. Computer Science",
+          "graduationYear": 2018
+        }
+      ],
+      "skills": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "CSS-in-JS",
+        "GraphQL",
+        "D3.js",
+        "Webpack",
+        "Node.js",
+        "Figma",
+        "Accessibility"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-001"
+    },
+    {
+      "id": "li-002",
+      "firstName": "Jamie",
+      "lastName": "Chen",
+      "headline": "Senior Software Engineer at Google | Distributed Systems, Go, Kubernetes",
+      "location": "Palo Alto, CA",
+      "profileUrl": "https://linkedin.com/in/jamie-chen-7d1e4c",
+      "connections": 847,
+      "candidateId": "cand-002",
+      "experience": [
+        {
+          "company": "Google",
+          "title": "Senior Software Engineer",
+          "startDate": "2021-01",
+          "endDate": null,
+          "current": true,
+          "description": "Tech lead on Google Cloud's internal service mesh team. Designed and implemented a gRPC-based traffic management layer handling 2M+ RPS across 15 regions. Mentoring 3 junior engineers and driving adoption of Go best practices across the org."
+        },
+        {
+          "company": "Uber",
+          "title": "Software Engineer II",
+          "startDate": "2018-03",
+          "endDate": "2020-12",
+          "current": false,
+          "description": "Built core components of Uber's real-time dispatch system. Designed a Kafka-based event pipeline processing 500K ride events per minute. Reduced P99 latency of driver-rider matching from 800ms to 200ms through caching and query optimization."
+        },
+        {
+          "company": "Palantir Technologies",
+          "title": "Software Engineer",
+          "startDate": "2016-06",
+          "endDate": "2018-02",
+          "current": false,
+          "description": "Developed backend services for Palantir Foundry's data integration platform. Built distributed ETL pipelines in Java and Python processing terabytes of structured and unstructured data for government and enterprise clients."
+        }
+      ],
+      "education": [
+        {
+          "institution": "Stanford University",
+          "degree": "M.S. Computer Science (Systems Track)",
+          "graduationYear": 2016
+        },
+        {
+          "institution": "University of Illinois at Urbana-Champaign",
+          "degree": "B.S. Computer Science",
+          "graduationYear": 2014
+        }
+      ],
+      "skills": [
+        "Go",
+        "Python",
+        "Kubernetes",
+        "gRPC",
+        "Distributed Systems",
+        "Kafka",
+        "Docker",
+        "Terraform",
+        "PostgreSQL",
+        "System Design"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-002"
+    },
+    {
+      "id": "li-003",
+      "firstName": "Morgan",
+      "lastName": "Taylor",
+      "headline": "Senior Frontend Developer at Figma | React, WebGL, Design Systems",
+      "location": "Oakland, CA",
+      "profileUrl": "https://linkedin.com/in/morgan-taylor-4b8e1a",
+      "connections": 382,
+      "candidateId": "cand-003",
+      "experience": [
+        {
+          "company": "Figma",
+          "title": "Senior Frontend Developer",
+          "startDate": "2022-01",
+          "endDate": null,
+          "current": true,
+          "description": "Working on Figma's real-time collaborative canvas renderer. Optimized WebGL rendering pipeline to handle 10K+ objects at 60fps. Built custom React component library powering Figma's plugin marketplace and developer tools."
+        },
+        {
+          "company": "Adobe",
+          "title": "Frontend Engineer",
+          "startDate": "2019-08",
+          "endDate": "2021-12",
+          "current": false,
+          "description": "Contributed to Adobe XD's web version, focusing on canvas rendering and real-time collaboration features. Implemented GPU-accelerated vector rendering using WebGL and Canvas API for complex design compositions."
+        },
+        {
+          "company": "Mapbox",
+          "title": "Junior Software Engineer",
+          "startDate": "2017-06",
+          "endDate": "2019-07",
+          "current": false,
+          "description": "Built interactive map visualization features using Canvas API and WebGL. Developed custom map styling tools and contributed to the open-source Mapbox GL JS library."
+        }
+      ],
+      "education": [
+        {
+          "institution": "Carnegie Mellon University",
+          "degree": "B.S. Computer Science",
+          "graduationYear": 2017
+        }
+      ],
+      "skills": [
+        "React",
+        "WebGL",
+        "Canvas API",
+        "Design Systems",
+        "TypeScript",
+        "Three.js",
+        "GLSL Shaders",
+        "Performance Optimization",
+        "Web Workers"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-003"
+    },
+    {
+      "id": "li-004",
+      "firstName": "Samira",
+      "lastName": "Patel",
+      "headline": "Product Manager at Notion | AI-Powered Productivity, User Research",
+      "location": "San Jose, CA",
+      "profileUrl": "https://linkedin.com/in/samira-patel-2c7d9f",
+      "connections": 421,
+      "candidateId": "cand-004",
+      "experience": [
+        {
+          "company": "Notion",
+          "title": "Product Manager",
+          "startDate": "2022-06",
+          "endDate": null,
+          "current": true,
+          "description": "Leading the Notion AI product initiative. Defined roadmap for AI-assisted writing, summarization, and Q&A features launched to 30M+ users. Drove 25% increase in daily active usage through iterative user research and A/B testing."
+        },
+        {
+          "company": "Slack",
+          "title": "Associate Product Manager",
+          "startDate": "2020-01",
+          "endDate": "2022-05",
+          "current": false,
+          "description": "Owned the Slack Connect product area, enabling cross-organization collaboration. Shipped features that grew external channel usage by 60% YoY. Conducted 100+ user interviews to inform enterprise security and compliance requirements."
+        },
+        {
+          "company": "Microsoft",
+          "title": "Program Manager Intern",
+          "startDate": "2019-05",
+          "endDate": "2019-08",
+          "current": false,
+          "description": "Worked on Microsoft Teams' meeting experience. Researched and prototyped real-time meeting transcript features. Presented findings to VP-level stakeholders."
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Michigan",
+          "degree": "B.S. Information Science",
+          "graduationYear": 2020
+        }
+      ],
+      "skills": [
+        "Product Strategy",
+        "AI/ML Products",
+        "User Research",
+        "SQL",
+        "A/B Testing",
+        "Roadmap Planning",
+        "Competitive Analysis",
+        "Data Analysis",
+        "Figma"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-004"
+    },
+    {
+      "id": "li-005",
+      "firstName": "Jordan",
+      "lastName": "Lee",
+      "headline": "UX Designer at Spotify | Interaction Design, Motion, User Research",
+      "location": "Los Angeles, CA",
+      "profileUrl": "https://linkedin.com/in/jordan-lee-8f3a5e",
+      "connections": 312,
+      "candidateId": "cand-005",
+      "experience": [
+        {
+          "company": "Spotify",
+          "title": "UX Designer",
+          "startDate": "2023-02",
+          "endDate": null,
+          "current": true,
+          "description": "Designing interaction patterns for Spotify's personalized discovery features including DJ and Daylist. Created motion design language for micro-interactions across mobile and desktop. Led redesign of the library management experience serving 600M+ users."
+        },
+        {
+          "company": "Snap Inc.",
+          "title": "Product Designer",
+          "startDate": "2021-03",
+          "endDate": "2023-01",
+          "current": false,
+          "description": "Designed AR Lens creation tools and Spotlight content discovery flows. Built interactive prototypes in Framer and After Effects to validate novel gesture-based interactions. Shipped redesigned camera UX that increased daily Lens usage by 18%."
+        }
+      ],
+      "education": [
+        {
+          "institution": "ArtCenter College of Design",
+          "degree": "BFA Interaction Design",
+          "graduationYear": 2021
+        }
+      ],
+      "skills": [
+        "Figma",
+        "Motion Design",
+        "Interaction Design",
+        "User Research",
+        "Prototyping",
+        "After Effects",
+        "Framer",
+        "Design Systems",
+        "Usability Testing"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-005"
+    },
+    {
+      "id": "li-006",
+      "firstName": "Casey",
+      "lastName": "Nguyen",
+      "headline": "Senior SDE at Amazon | AWS, Distributed Systems, Microservices",
+      "location": "Seattle, WA",
+      "profileUrl": "https://linkedin.com/in/casey-nguyen-1d6b3c",
+      "connections": 504,
+      "candidateId": "cand-006",
+      "experience": [
+        {
+          "company": "Amazon Web Services",
+          "title": "Senior Software Development Engineer",
+          "startDate": "2020-04",
+          "endDate": null,
+          "current": true,
+          "description": "Tech lead on AWS Lambda's cold start optimization team. Redesigned container pooling strategy that reduced P99 cold start latency by 45% across all Lambda runtimes. Architected cross-region replication system for Lambda@Edge using DynamoDB global tables."
+        },
+        {
+          "company": "Amazon",
+          "title": "Software Development Engineer II",
+          "startDate": "2017-09",
+          "endDate": "2020-03",
+          "current": false,
+          "description": "Built inventory management microservices for Amazon Fulfillment. Designed event-driven architecture processing 1M+ inventory updates per minute using SQS and SNS. Led migration from monolithic Oracle database to DynamoDB, reducing operational costs by 60%."
+        },
+        {
+          "company": "Boeing",
+          "title": "Software Engineer",
+          "startDate": "2015-06",
+          "endDate": "2017-08",
+          "current": false,
+          "description": "Developed flight simulation software and real-time telemetry processing systems. Built data pipelines for aircraft sensor data analysis using Python and Java."
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Washington",
+          "degree": "B.S. Computer Science",
+          "graduationYear": 2015
+        }
+      ],
+      "skills": [
+        "Java",
+        "Python",
+        "AWS",
+        "DynamoDB",
+        "Microservices",
+        "Lambda",
+        "SQS/SNS",
+        "CloudFormation",
+        "System Design",
+        "Technical Leadership"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-006"
+    },
+    {
+      "id": "li-008",
+      "firstName": "Taylor",
+      "lastName": "Martinez",
+      "headline": "Frontend Engineer II at Meta | React, TypeScript, React Native",
+      "location": "San Francisco, CA",
+      "profileUrl": "https://linkedin.com/in/taylor-martinez-5e2d8a",
+      "connections": 408,
+      "candidateId": "cand-008",
+      "experience": [
+        {
+          "company": "Meta",
+          "title": "Frontend Engineer II",
+          "startDate": "2023-01",
+          "endDate": null,
+          "current": true,
+          "description": "Working on Instagram's web performance team. Led initiative to reduce Time to Interactive by 30% through code splitting and lazy loading optimizations. Building shared React component infrastructure used across Instagram, Facebook, and Threads web apps."
+        },
+        {
+          "company": "Coinbase",
+          "title": "Frontend Engineer",
+          "startDate": "2021-04",
+          "endDate": "2022-12",
+          "current": false,
+          "description": "Built Coinbase's real-time trading dashboard using React and TypeScript. Implemented WebSocket-based price feeds with optimistic UI updates. Developed cross-platform components shared between web and React Native mobile app."
+        },
+        {
+          "company": "Hulu",
+          "title": "Junior Frontend Developer",
+          "startDate": "2019-07",
+          "endDate": "2021-03",
+          "current": false,
+          "description": "Contributed to Hulu's content discovery and playback interfaces. Built accessible video player controls and search experience components. Improved Lighthouse performance scores from 45 to 82 through bundle optimization."
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of California, Los Angeles",
+          "degree": "B.S. Computer Science",
+          "graduationYear": 2019
+        }
+      ],
+      "skills": [
+        "React",
+        "TypeScript",
+        "React Native",
+        "GraphQL",
+        "Performance Optimization",
+        "Web Vitals",
+        "Webpack",
+        "Jest",
+        "CSS Modules",
+        "Accessibility"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-008"
+    },
+    {
+      "id": "li-009",
+      "firstName": "Chris",
+      "lastName": "Anderson",
+      "headline": "Software Engineer III at Netflix | Java, Microservices, Cloud Infrastructure",
+      "location": "Portland, OR",
+      "profileUrl": "https://linkedin.com/in/chris-anderson-3c9f7d",
+      "connections": 356,
+      "candidateId": "cand-009",
+      "experience": [
+        {
+          "company": "Netflix",
+          "title": "Software Engineer III",
+          "startDate": "2021-06",
+          "endDate": null,
+          "current": true,
+          "description": "Building Netflix's content delivery metadata services. Designed event-sourced architecture for title metadata propagation across 30+ downstream services. Owns the Kafka-based change data capture pipeline processing 200K events/sec for real-time content catalog updates."
+        },
+        {
+          "company": "Nike (Digital)",
+          "title": "Senior Software Engineer",
+          "startDate": "2019-01",
+          "endDate": "2021-05",
+          "current": false,
+          "description": "Led backend development for Nike's SNKRS app launch system handling 10M+ concurrent users during product drops. Built inventory reservation microservices using Spring Boot and Redis. Implemented circuit breaker patterns that eliminated cascading failures during peak traffic."
+        },
+        {
+          "company": "Intel",
+          "title": "Software Engineer",
+          "startDate": "2016-08",
+          "endDate": "2018-12",
+          "current": false,
+          "description": "Developed cloud management tools for Intel's data center orchestration platform. Built RESTful APIs and monitoring dashboards using Java and Python."
+        }
+      ],
+      "education": [
+        {
+          "institution": "Oregon State University",
+          "degree": "B.S. Computer Science",
+          "graduationYear": 2016
+        }
+      ],
+      "skills": [
+        "Java",
+        "Python",
+        "Microservices",
+        "Kafka",
+        "AWS",
+        "Spring Boot",
+        "Redis",
+        "Docker",
+        "Kubernetes",
+        "Event-Driven Architecture"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-009"
+    },
+    {
+      "id": "li-010",
+      "firstName": "Nina",
+      "lastName": "Rodriguez",
+      "headline": "Senior Product Manager at Salesforce | Enterprise SaaS, AI/ML Products",
+      "location": "San Francisco, CA",
+      "profileUrl": "https://linkedin.com/in/nina-rodriguez-6a4e2b",
+      "connections": 612,
+      "candidateId": "cand-010",
+      "experience": [
+        {
+          "company": "Salesforce",
+          "title": "Senior Product Manager",
+          "startDate": "2022-03",
+          "endDate": null,
+          "current": true,
+          "description": "Leading Einstein AI product strategy for Sales Cloud. Shipped AI-powered lead scoring and opportunity insights features adopted by 15K+ enterprise accounts. Defined GTM strategy for generative AI copilot features, driving $40M in incremental ARR."
+        },
+        {
+          "company": "Twilio",
+          "title": "Product Manager",
+          "startDate": "2020-01",
+          "endDate": "2022-02",
+          "current": false,
+          "description": "Owned Twilio Flex contact center product. Launched real-time sentiment analysis and agent assist features powered by ML models. Grew Flex revenue 80% YoY by expanding into healthcare and financial services verticals."
+        },
+        {
+          "company": "McKinsey & Company",
+          "title": "Business Analyst",
+          "startDate": "2017-07",
+          "endDate": "2019-12",
+          "current": false,
+          "description": "Advised Fortune 500 technology clients on digital transformation strategy. Led a 6-month engagement helping a major retailer build their first data science team and ML-powered recommendation engine."
+        }
+      ],
+      "education": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "B.S. Computer Science and Economics",
+          "graduationYear": 2017
+        }
+      ],
+      "skills": [
+        "Product Strategy",
+        "AI/ML Products",
+        "Enterprise SaaS",
+        "SQL",
+        "Go-To-Market Strategy",
+        "Stakeholder Management",
+        "Data Analysis",
+        "Competitive Intelligence",
+        "Roadmap Planning"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-010"
+    },
+    {
+      "id": "li-011",
+      "firstName": "Sam",
+      "lastName": "Wilson",
+      "headline": "Senior Frontend Engineer at Vercel | Next.js, React, TypeScript",
+      "location": "San Francisco, CA",
+      "profileUrl": "https://linkedin.com/in/sam-wilson-8b5c3e",
+      "connections": 453,
+      "candidateId": "cand-011",
+      "experience": [
+        {
+          "company": "Vercel",
+          "title": "Senior Frontend Engineer",
+          "startDate": "2022-08",
+          "endDate": null,
+          "current": true,
+          "description": "Core contributor to Vercel's dashboard and deployment platform UI. Implemented the new App Router-based analytics dashboard with real-time streaming updates. Built Vercel's internal component library used across all product surfaces, reducing UI development time by 50%."
+        },
+        {
+          "company": "Shopify",
+          "title": "Frontend Developer",
+          "startDate": "2020-03",
+          "endDate": "2022-07",
+          "current": false,
+          "description": "Built merchant-facing storefront customization tools using React and TypeScript. Developed Shopify's theme editor with live preview capabilities. Contributed to Polaris design system, shipping 15+ accessible components used by 2M+ merchants."
+        },
+        {
+          "company": "Automattic (WordPress)",
+          "title": "JavaScript Developer",
+          "startDate": "2018-01",
+          "endDate": "2020-02",
+          "current": false,
+          "description": "Worked on the Gutenberg block editor, building custom blocks and editor extensions. Implemented drag-and-drop layout system and real-time collaborative editing features using CRDT-based synchronization."
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of Michigan",
+          "degree": "B.S. Computer Science",
+          "graduationYear": 2018
+        }
+      ],
+      "skills": [
+        "React",
+        "TypeScript",
+        "Next.js",
+        "Node.js",
+        "Tailwind CSS",
+        "Vercel",
+        "Design Systems",
+        "Server Components",
+        "Edge Functions",
+        "Web Performance"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-011"
+    },
+    {
+      "id": "li-012",
+      "firstName": "Emma",
+      "lastName": "Davis",
+      "headline": "Staff Engineer at Datadog | Distributed Systems, Observability, Go",
+      "location": "Berkeley, CA",
+      "profileUrl": "https://linkedin.com/in/emma-davis-2f7a9c",
+      "connections": 714,
+      "candidateId": "cand-012",
+      "experience": [
+        {
+          "company": "Datadog",
+          "title": "Staff Engineer",
+          "startDate": "2022-01",
+          "endDate": null,
+          "current": true,
+          "description": "Technical lead for Datadog's distributed tracing backend. Architected the next-generation trace ingestion pipeline handling 15 trillion spans per day using Go and Kafka. Drove adoption of OpenTelemetry standards across the platform, enabling seamless integration with 200+ customer environments."
+        },
+        {
+          "company": "Cloudflare",
+          "title": "Senior Systems Engineer",
+          "startDate": "2019-04",
+          "endDate": "2021-12",
+          "current": false,
+          "description": "Built core components of Cloudflare Workers runtime and edge computing platform. Designed the V8 isolate pooling system that reduced cold start times from 50ms to 5ms. Led performance optimization efforts for the global DNS resolver serving 1.5T queries daily."
+        },
+        {
+          "company": "Dropbox",
+          "title": "Backend Engineer",
+          "startDate": "2016-06",
+          "endDate": "2019-03",
+          "current": false,
+          "description": "Worked on Dropbox's Magic Pocket storage system, migrating petabytes of data from AWS S3 to custom infrastructure. Built monitoring and alerting systems for storage cluster health using Python and Go."
+        }
+      ],
+      "education": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "M.Eng. Electrical Engineering and Computer Science",
+          "graduationYear": 2016
+        },
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "B.S. Computer Science",
+          "graduationYear": 2015
+        }
+      ],
+      "skills": [
+        "Go",
+        "Python",
+        "Kubernetes",
+        "Distributed Tracing",
+        "PostgreSQL",
+        "Kafka",
+        "OpenTelemetry",
+        "System Design",
+        "Performance Engineering",
+        "Technical Leadership"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-012"
+    },
+    {
+      "id": "li-014",
+      "firstName": "Olivia",
+      "lastName": "Martinez",
+      "headline": "Lead UX Designer at Figma | Design Systems, Voice UI, Accessibility",
+      "location": "New York, NY",
+      "profileUrl": "https://linkedin.com/in/olivia-martinez-9d3b7f",
+      "connections": 548,
+      "candidateId": "cand-014",
+      "experience": [
+        {
+          "company": "Figma",
+          "title": "Lead UX Designer",
+          "startDate": "2022-06",
+          "endDate": null,
+          "current": true,
+          "description": "Leading design for Figma's AI-powered features including auto-layout suggestions and design token generation. Built and maintained Figma's internal design system used by 40+ designers. Pioneered voice command interface prototypes for hands-free design workflows."
+        },
+        {
+          "company": "Google",
+          "title": "Senior UX Designer",
+          "startDate": "2019-09",
+          "endDate": "2022-05",
+          "current": false,
+          "description": "Designed conversational interfaces for Google Assistant on smart displays and Nest Hub. Led accessibility audit and redesign of Assistant's visual responses, achieving WCAG 2.1 AA compliance. Shipped voice-first interaction patterns adopted across 500M+ devices."
+        },
+        {
+          "company": "IBM Design",
+          "title": "UX Designer",
+          "startDate": "2017-01",
+          "endDate": "2019-08",
+          "current": false,
+          "description": "Designed enterprise AI interfaces for Watson products. Created the design language for Watson Assistant's conversational UI components. Conducted 200+ user research sessions with enterprise customers to inform AI interaction patterns."
+        }
+      ],
+      "education": [
+        {
+          "institution": "Rhode Island School of Design",
+          "degree": "MFA Graphic Design",
+          "graduationYear": 2017
+        },
+        {
+          "institution": "New York University",
+          "degree": "B.A. Computer Science",
+          "graduationYear": 2014
+        }
+      ],
+      "skills": [
+        "Design Systems",
+        "Voice UI",
+        "User Research",
+        "Accessibility",
+        "Figma",
+        "Prototyping",
+        "Conversational Design",
+        "WCAG Compliance",
+        "Workshop Facilitation",
+        "Design Thinking"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=cand-014"
+    },
+    {
+      "id": "li-015",
+      "firstName": "Aisha",
+      "lastName": "Williams",
+      "headline": "Staff Frontend Engineer at Netflix | React, Performance, Web Platform",
+      "location": "Los Gatos, CA",
+      "profileUrl": "https://linkedin.com/in/aisha-williams-7c4e2d",
+      "connections": 603,
+      "experience": [
+        {
+          "company": "Netflix",
+          "title": "Staff Frontend Engineer",
+          "startDate": "2021-03",
+          "endDate": null,
+          "current": true,
+          "description": "Leading Netflix's web performance and platform team. Architected the migration from legacy client-side rendering to React Server Components, reducing TTI by 50% across Netflix.com. Built custom bundler tooling that reduced JavaScript bundle sizes by 35% and established performance budgets enforced in CI."
+        },
+        {
+          "company": "Twitter",
+          "title": "Senior Frontend Engineer",
+          "startDate": "2018-06",
+          "endDate": "2021-02",
+          "current": false,
+          "description": "Core contributor to Twitter's web app rewrite (Twitter Lite to twitter.com PWA). Built the virtualized timeline renderer handling infinite scroll with 60fps performance. Designed the code splitting architecture that reduced initial bundle from 1.2MB to 300KB."
+        },
+        {
+          "company": "LinkedIn",
+          "title": "Frontend Engineer",
+          "startDate": "2016-08",
+          "endDate": "2018-05",
+          "current": false,
+          "description": "Worked on LinkedIn's feed rendering engine and rich media embedding system. Built A/B testing infrastructure for frontend experiments reaching 700M+ users."
+        }
+      ],
+      "education": [
+        {
+          "institution": "Stanford University",
+          "degree": "B.S. Computer Science (HCI Track)",
+          "graduationYear": 2016
+        }
+      ],
+      "skills": [
+        "React",
+        "TypeScript",
+        "Performance Optimization",
+        "React Server Components",
+        "Web Platform APIs",
+        "Webpack",
+        "Node.js",
+        "A/B Testing",
+        "Technical Leadership",
+        "Web Vitals"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=li-015"
+    },
+    {
+      "id": "li-016",
+      "firstName": "Daniel",
+      "lastName": "Park",
+      "headline": "Senior Backend Engineer at Coinbase | Go, Rust, Distributed Systems",
+      "location": "San Francisco, CA",
+      "profileUrl": "https://linkedin.com/in/daniel-park-4a8f6c",
+      "connections": 451,
+      "experience": [
+        {
+          "company": "Coinbase",
+          "title": "Senior Backend Engineer",
+          "startDate": "2022-01",
+          "endDate": null,
+          "current": true,
+          "description": "Building Coinbase's next-generation trading engine in Rust. Designed lock-free order matching system achieving sub-microsecond latency for spot trading pairs. Led migration of settlement services from Ruby to Go, improving throughput by 10x and reducing infrastructure costs by 40%."
+        },
+        {
+          "company": "Figma",
+          "title": "Backend Engineer",
+          "startDate": "2019-09",
+          "endDate": "2021-12",
+          "current": false,
+          "description": "Built real-time collaboration infrastructure using CRDTs and WebSockets. Designed the multiplayer cursor and selection sync system handling 100K+ concurrent editing sessions. Implemented storage layer for design file versioning using PostgreSQL and S3."
+        },
+        {
+          "company": "Jane Street",
+          "title": "Software Developer",
+          "startDate": "2017-07",
+          "endDate": "2019-08",
+          "current": false,
+          "description": "Developed low-latency market data processing systems in OCaml. Built real-time risk calculation engine for options trading desk. Optimized network stack for sub-millisecond message processing."
+        }
+      ],
+      "education": [
+        {
+          "institution": "Massachusetts Institute of Technology",
+          "degree": "B.S. Computer Science and Mathematics",
+          "graduationYear": 2017
+        }
+      ],
+      "skills": [
+        "Go",
+        "Rust",
+        "Distributed Systems",
+        "Blockchain Infrastructure",
+        "PostgreSQL",
+        "Redis",
+        "gRPC",
+        "Low-Latency Systems",
+        "System Architecture",
+        "OCaml"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=li-016"
+    },
+    {
+      "id": "li-017",
+      "firstName": "Rachel",
+      "lastName": "Kim",
+      "headline": "Senior Data Engineer at Meta | ML Infrastructure, Real-time Systems, Python",
+      "location": "Menlo Park, CA",
+      "profileUrl": "https://linkedin.com/in/rachel-kim-3b9d5e",
+      "connections": 384,
+      "experience": [
+        {
+          "company": "Meta",
+          "title": "Senior Data Engineer",
+          "startDate": "2022-04",
+          "endDate": null,
+          "current": true,
+          "description": "Building Meta's real-time ML feature store powering recommendation systems across Facebook, Instagram, and Reels. Designed streaming feature computation pipeline processing 50B+ events daily using Spark Structured Streaming. Reduced feature freshness latency from 1 hour to under 5 minutes."
+        },
+        {
+          "company": "Airbnb",
+          "title": "Data Engineer",
+          "startDate": "2020-06",
+          "endDate": "2022-03",
+          "current": false,
+          "description": "Built Airbnb's experimentation data platform supporting 1000+ concurrent A/B tests. Designed the metrics computation framework using Apache Spark and Airflow that automated statistical significance calculations. Reduced experiment analysis time from days to minutes."
+        },
+        {
+          "company": "Spotify",
+          "title": "Junior Data Engineer",
+          "startDate": "2018-09",
+          "endDate": "2020-05",
+          "current": false,
+          "description": "Worked on Spotify's music recommendation data pipelines. Built ETL jobs processing user listening behavior data for collaborative filtering models. Contributed to the real-time event processing system powering Discover Weekly."
+        }
+      ],
+      "education": [
+        {
+          "institution": "Carnegie Mellon University",
+          "degree": "M.S. Machine Learning",
+          "graduationYear": 2018
+        },
+        {
+          "institution": "University of California, San Diego",
+          "degree": "B.S. Computer Science",
+          "graduationYear": 2016
+        }
+      ],
+      "skills": [
+        "Python",
+        "Apache Spark",
+        "Real-time ML",
+        "Feature Stores",
+        "Kafka",
+        "Airflow",
+        "SQL",
+        "TensorFlow",
+        "Data Modeling",
+        "Stream Processing"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=li-017"
+    },
+    {
+      "id": "li-018",
+      "firstName": "James",
+      "lastName": "O'Brien",
+      "headline": "Lead UX Designer at Apple | Voice UI, Spatial Design, Design Systems",
+      "location": "Cupertino, CA",
+      "profileUrl": "https://linkedin.com/in/james-obrien-6d2a4f",
+      "connections": 523,
+      "experience": [
+        {
+          "company": "Apple",
+          "title": "Lead UX Designer",
+          "startDate": "2020-01",
+          "endDate": null,
+          "current": true,
+          "description": "Leading design for Siri's multimodal interaction experiences across iPhone, HomePod, and Vision Pro. Defined the interaction patterns for spatial UI in visionOS, establishing guidelines adopted by 50+ internal teams. Built Apple's voice interaction design system covering conversation flows, error recovery, and accessibility."
+        },
+        {
+          "company": "Amazon",
+          "title": "Senior UX Designer, Alexa",
+          "startDate": "2017-03",
+          "endDate": "2019-12",
+          "current": false,
+          "description": "Designed voice-first experiences for Alexa Skills and Echo Show multimodal interfaces. Created the Alexa Design System's voice interaction patterns used by 100K+ third-party developers. Led user research programs studying voice interaction behavior across demographics."
+        },
+        {
+          "company": "IDEO",
+          "title": "Interaction Designer",
+          "startDate": "2014-06",
+          "endDate": "2017-02",
+          "current": false,
+          "description": "Designed innovative interfaces for healthcare, automotive, and consumer electronics clients. Led design sprints for Fortune 500 companies exploring voice and gesture-based interactions. Shipped physical-digital hybrid experiences for retail environments."
+        }
+      ],
+      "education": [
+        {
+          "institution": "Parsons School of Design",
+          "degree": "MFA Design and Technology",
+          "graduationYear": 2014
+        },
+        {
+          "institution": "University of Notre Dame",
+          "degree": "B.A. Visual Communication Design",
+          "graduationYear": 2011
+        }
+      ],
+      "skills": [
+        "Voice UI",
+        "Spatial Design",
+        "Design Systems",
+        "visionOS",
+        "Prototyping",
+        "User Research",
+        "Conversational Design",
+        "Accessibility",
+        "Motion Design",
+        "Design Leadership"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=li-018"
+    },
+    {
+      "id": "li-019",
+      "firstName": "Maria",
+      "lastName": "Santos",
+      "headline": "Product Manager at OpenAI | AI Product Strategy, Developer Tools",
+      "location": "San Francisco, CA",
+      "profileUrl": "https://linkedin.com/in/maria-santos-8e1c5a",
+      "connections": 342,
+      "experience": [
+        {
+          "company": "OpenAI",
+          "title": "Product Manager",
+          "startDate": "2023-06",
+          "endDate": null,
+          "current": true,
+          "description": "Leading product strategy for OpenAI's developer platform and API products. Shipped function calling, JSON mode, and structured outputs features adopted by 2M+ developers. Defined pricing strategy and usage tiers that grew API revenue 300% YoY."
+        },
+        {
+          "company": "Stripe",
+          "title": "Product Manager, Developer Experience",
+          "startDate": "2021-04",
+          "endDate": "2023-05",
+          "current": false,
+          "description": "Owned Stripe's API developer experience and documentation platform. Redesigned the API reference and interactive code examples, improving developer onboarding completion rate by 45%. Launched Stripe Apps marketplace enabling third-party integrations."
+        },
+        {
+          "company": "Google",
+          "title": "Associate Product Manager",
+          "startDate": "2019-09",
+          "endDate": "2021-03",
+          "current": false,
+          "description": "Worked on Google Cloud's AI/ML product suite including Vertex AI. Defined product requirements for AutoML Vision and Natural Language APIs. Conducted competitive analysis and market sizing for enterprise AI adoption."
+        }
+      ],
+      "education": [
+        {
+          "institution": "University of California, Berkeley",
+          "degree": "MBA, Haas School of Business",
+          "graduationYear": 2019
+        },
+        {
+          "institution": "University of California, Berkeley",
+          "degree": "B.S. Computer Science",
+          "graduationYear": 2015
+        }
+      ],
+      "skills": [
+        "AI Product Strategy",
+        "Developer Tools",
+        "API Design",
+        "Go-To-Market",
+        "Pricing Strategy",
+        "Technical Writing",
+        "SQL",
+        "Python",
+        "Competitive Analysis"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=li-019"
+    },
+    {
+      "id": "li-020",
+      "firstName": "Raj",
+      "lastName": "Mehta",
+      "headline": "Principal Engineer at Stripe | System Architecture, Payment Systems, Go & Rust",
+      "location": "San Francisco, CA",
+      "profileUrl": "https://linkedin.com/in/raj-mehta-2b7d4e",
+      "connections": 912,
+      "experience": [
+        {
+          "company": "Stripe",
+          "title": "Principal Engineer",
+          "startDate": "2020-01",
+          "endDate": null,
+          "current": true,
+          "description": "Architecting Stripe's next-generation payment processing platform. Led redesign of the core transaction engine from Ruby to Go/Rust, achieving 99.9999% uptime and sub-50ms P99 latency for payment authorization. Owns technical strategy for Stripe's financial infrastructure serving $1T+ in annual payment volume. Mentoring 15+ senior engineers across 4 teams."
+        },
+        {
+          "company": "Google",
+          "title": "Staff Software Engineer",
+          "startDate": "2016-03",
+          "endDate": "2019-12",
+          "current": false,
+          "description": "Tech lead for Google Pay's backend infrastructure. Designed the tokenization and fraud detection pipeline processing 500M+ transactions monthly. Built real-time risk scoring system using TensorFlow Serving that reduced fraud rates by 40% while maintaining <10ms inference latency."
+        },
+        {
+          "company": "Amazon",
+          "title": "Senior Software Engineer",
+          "startDate": "2012-08",
+          "endDate": "2016-02",
+          "current": false,
+          "description": "Built core components of Amazon's checkout and payment processing systems. Designed the distributed transaction coordination layer handling Black Friday scale (100K+ orders per minute). Led the migration from SOAP to RESTful microservices architecture."
+        }
+      ],
+      "education": [
+        {
+          "institution": "Georgia Institute of Technology",
+          "degree": "M.S. Computer Science (Systems Specialization)",
+          "graduationYear": 2012
+        },
+        {
+          "institution": "Indian Institute of Technology Bombay",
+          "degree": "B.Tech Computer Science and Engineering",
+          "graduationYear": 2010
+        }
+      ],
+      "skills": [
+        "System Architecture",
+        "Payment Systems",
+        "Go",
+        "Rust",
+        "Distributed Systems",
+        "Technical Leadership",
+        "Java",
+        "PostgreSQL",
+        "Redis",
+        "Capacity Planning"
+      ],
+      "avatarUrl": "https://api.dicebear.com/9.x/notionists/svg?seed=li-020"
+    }
+  ],
+  "inmails": [
+    {
+      "id": "im-001",
+      "toProfileId": "li-001",
+      "toName": "Alex Rivera",
+      "fromTeamMemberId": "tm-001",
+      "fromName": "Sarah Kim",
+      "subject": "Exciting Frontend Opportunity",
+      "sentAt": "2026-01-19T10:30:00Z",
+      "status": "replied",
+      "body": "Hi Alex,\n\nI came across your profile and was really impressed by your work at Stripe — especially the dashboard migration to React with TypeScript. The performance focus and attention to developer experience really stood out.\n\nI'm reaching out because we have a Senior Frontend Engineer opening on our team that I think could be a great fit. We're building an AI-powered product that reimagines how people interact with software — think intent-driven interfaces where the UI adapts to what users need in real time. It's a technically challenging role involving React, TypeScript, and some really cutting-edge interaction patterns.\n\nThe team is small (8 engineers), well-funded, and moving fast. You'd have significant ownership over the frontend architecture and a direct impact on the product direction.\n\nWould you be open to a quick 20-minute chat to share more about what we're building? No pressure at all — happy to work around your schedule.\n\nBest,\nSarah Kim\nTalent Acquisition Lead",
+      "reply": {
+        "body": "Hi Sarah,\n\nThanks for reaching out — the role sounds really interesting. I've been thinking a lot about adaptive interfaces and how AI can change the way we build frontend experiences, so the timing is great.\n\nI'd love to learn more about the team and the product vision. I'm generally free Tuesday and Thursday afternoons if that works for a quick call.\n\nLooking forward to it!\n\nBest,\nAlex",
+        "repliedAt": "2026-01-20T14:15:00Z"
+      }
+    },
+    {
+      "id": "im-002",
+      "toProfileId": "li-015",
+      "toName": "Aisha Williams",
+      "fromTeamMemberId": "tm-001",
+      "fromName": "Sarah Kim",
+      "subject": "Staff Frontend Engineer Role",
+      "sentAt": "2026-01-25T09:00:00Z",
+      "status": "read",
+      "body": "Hi Aisha,\n\nYour work on Netflix's web performance platform is exactly the kind of expertise we're looking for. The migration to React Server Components and the custom bundler tooling you built are seriously impressive — we've been following Netflix's engineering blog posts on that work.\n\nWe're hiring a Staff Frontend Engineer to lead the frontend architecture for our AI-powered UI platform. The role involves designing a component system where interfaces are dynamically composed based on user intent — it's a novel problem space that requires deep knowledge of React internals, rendering performance, and component architecture.\n\nGiven your experience building platform-level frontend infrastructure at Netflix and Twitter, I think you'd find the technical challenges here really compelling. The founding team includes engineers from Anthropic and Vercel, and we're backed by Sequoia.\n\nWould you be open to learning more? Happy to share our technical architecture doc if that's helpful.\n\nBest,\nSarah Kim\nTalent Acquisition Lead",
+      "reply": null
+    },
+    {
+      "id": "im-003",
+      "toProfileId": "li-016",
+      "toName": "Daniel Park",
+      "fromTeamMemberId": "tm-001",
+      "fromName": "Sarah Kim",
+      "subject": "Staff Backend Engineer — AI Platform",
+      "sentAt": "2026-01-27T11:45:00Z",
+      "status": "replied",
+      "body": "Hi Daniel,\n\nI've been really impressed by Coinbase's trading engine work, and your background at Jane Street and Figma is a rare combination of low-latency systems and real-time collaboration infrastructure.\n\nWe're looking for a Staff Backend Engineer to architect the AI orchestration layer for our platform. The role involves designing the system that takes user intent, routes it through LLM inference, and delivers structured UI configurations in real time — all at sub-second latency. We're building in Go and Rust, and the problems span distributed systems, streaming inference, and novel caching strategies.\n\nThe team is small but exceptionally strong, and you'd have the opportunity to define the backend architecture from the ground up.\n\nWould love to tell you more over coffee if you're ever in the Mission district. No formal interview pressure — just a conversation.\n\nBest,\nSarah Kim\nTalent Acquisition Lead",
+      "reply": {
+        "body": "Hi Sarah,\n\nThanks for reaching out. I'm pretty happy at Coinbase but always open to hearing about interesting opportunities — especially ones involving Go and Rust in the AI space. The real-time UI generation problem sounds like a fascinating systems challenge.\n\nHappy to chat over coffee sometime. I'm usually around the Embarcadero area on Wednesdays. Let me know what works.\n\nCheers,\nDaniel",
+        "repliedAt": "2026-01-29T16:30:00Z"
+      }
+    }
+  ]
+}
